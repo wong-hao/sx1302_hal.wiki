@@ -83,6 +83,7 @@
 7. [```recv()```](https://www.cnblogs.com/fnlingnzb-learner/p/8523206.html)
 8. [```setsockopt()```](https://allen.blog.csdn.net/article/details/71078044?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-3.control&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-3.control)
 9. [字节序](https://www.ruanyifeng.com/blog/2016/11/byte-order.html)
+    - [Little Endian to Big Endian](https://www.scadacore.com/tools/programming-calculators/online-hex-converter/)
 
 sock_up：
 - init：main
