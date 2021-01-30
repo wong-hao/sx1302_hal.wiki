@@ -1,6 +1,5 @@
-# 3 PRIVATE FUNCTIONS and threads
-## 3.1 Theory
-### 3.1.1 main
+### 1 Theory
+#### 1.1 main
    ```main```：
    1. ```usage```：``./lora_pkt_fwd -h``
    2. ```parse_SX130x_configuration```
@@ -12,7 +11,7 @@
    作用：2~4显示固定内容，thread_up显示UPSTREAM json内容，main显示6 threads得到的统计内容，详见3.2节
    
 ---
-### 3.1.2 5 threads
+#### 1.2 5 threads
 /* --- THREAD 1: RECEIVING PACKETS AND FORWARDING THEM ---------------------- */
 
    ```thread_up```：
@@ -78,7 +77,7 @@
 
 ---
 
-## 3.2 Empirical experiment
+### 2 Empirical experiment
 
 ```cpp
 pi@raspberrypi:~/sx1302_hal/bin $ ./lora_pkt_fwd
@@ -208,18 +207,18 @@ CoreCell ADC reset through GPIO13...
 INFO: Exiting packet forwarder program
 ```
 
-## 3.3 Basic communication protocol between LoRa gateway and Network Server
+### 3 Basic communication protocol between LoRa gateway and Network Server
 > 可查的最详细的相关资料
 1. [PROTOCOL](https://github.com/Lora-net/sx1302_hal/blob/master/packet_forwarder/PROTOCOL.md)
 2. [LoRaWAN Network Server Demonstration: Gateway to Server Interface Definition](https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc2hhcmVwb2ludC5jb20vOmI6L2cvcGVyc29uYWwvMjIwMjA0NjAxX3NldV9lZHVfY24vRVJ4VTcxc1RCNFJEaFhVU0RUTXlXdU1CNHc1NHQyZ3JhT3NvdUpVckszYkt0dz9lPUVoWXBMdw==.mp3)
 3. [剖析 LoRaWAN Gateway 核心代码](https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc2hhcmVwb2ludC5jb20vOmI6L2cvcGVyc29uYWwvMjIwMjA0NjAxX3NldV9lZHVfY24vRVJXaXJLdnJiVEZPaS1xUGk3OFFfVTRCUm4tM1dwLXVwNTNLdVJ6ZE9leDllZz9lPXR6OWh3eA==.mp3)
 4. [PROTOCOL相关](https://blog.csdn.net/m0_38008027/article/details/89086175)
 
-### 3.3.1 UPstream protocol
+#### 3.1 UPstream protocol
 1. PUSH_DATA packet：thread_up
 2. PUSH_ACK packet：thread_up
 
-### 3.3.2 Downstream protocol
+#### 3.2 Downstream protocol
 1. PULL_DATA packet：thread_down
 2. PULL_ACK packet：thread_down
    - 与Confirmed message没有一点关系，这个是NS自动发送的

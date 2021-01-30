@@ -1,11 +1,10 @@
-# 5 硬件
-## 5.1 组成
+### 1 组成
 1. multi-channel SX1302 baseband IC
 2. two SX1250 RF transceivers
    
 这与global.config中的"SX130x_conf"紧密相关：["SX130x_conf" that should contain the parameters for the Lora concentrator board (RF channels definition, modem parameters, etc) ](https://github.com/Lora-net/sx1302_hal/tree/master/packet_forwarder)
 
-## 5.2 Concentrator reference design
+### 2 Concentrator reference design
 - [SX1302CxxxGW1](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1302cxxxgw1): v1.0.5
 - [SX1303CTSXXXGW1](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1303ctsxxxgw1)，可从[Added support for SX1303 chip, for further Fine Timestamping support.](https://github.com/Lora-net/sx1302_hal/releases/tag/V2.0.0)看出
 - [SX1302CSSXXXGW1](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1302cssxxxgw1)，可从[Added support for Listen-Before-Talk for AS923 region / Added support for Spectral Scan with additional sx1261 radio](https://github.com/Lora-net/sx1302_hal/releases/tag/V2.0.0)看出
@@ -17,5 +16,20 @@
   modulation schemes over the 150-960 MHz ISM frequency bands.  
 - One SX1302 and two SX1250 transceivers are used to complete an eight channel LoRa concentrator. 
 
-## 5.3 与程序的关系
+### 3 Gitee
+1. [repo](https://gitee.com/rejeee/gw1302s)
+
+2. Reference design: 
+   - [SX1302CxxxGW1](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1302cxxxgw1)
+   - 与GitHub的[区别](https://gitee.com/rejeee/gw1302s/commit/b06b85a7c87fce9f7d462f55b5913a3dc0c47df9)：
+     - 使用``#if USE_I2C_SENSOR ... #endif``注释了 温度temperature相关I2C相关代码 
+       - [I2C作用1](https://github.com/Lora-net/sx1302_hal/issues/28#issuecomment-755148306) 
+       - [I2C作用2](https://github.com/Lora-net/sx1302_hal/blob/05416800cd3f3681db49201fe4335835ef91c1a2/libloragw/src/loragw_hal.c#L1283)
+       - Source Insight 4.0不能看出哪些代码不能实际运行，而VS code可以通过虚化代码显示
+     - 测试程序中默认的**boardconf.lorawan_public = true**改成了**boardconf.lorawan_public = false**
+       ，但这与**global.config**默认SyncWord同步字设置不同，故实际收发与测试时，终端同步字设置相反
+       - SyncWord: LoRaWAN Regional Parameters得出0x34 (Public)
+     - **SX1302_RESET_PIN=23**改成了**SX1302_RESET_PIN=7**且去掉了其他GPIO引脚代码 (必须用GPOI7，其他没啥用)
+
+### 4 与程序的关系
 thread_jit入队出队的队列正是两个SX1250对应的radio_0、radio_1

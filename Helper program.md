@@ -1,5 +1,4 @@
-## 6 Helper program
-### 6.1 [Downlink server](https://github.com/Lora-net/sx1302_hal/tree/master/util_net_downlink)
+### 1 [Downlink server](https://github.com/Lora-net/sx1302_hal/tree/master/util_net_downlink)
 1. input:
    - 启动UDP forwarded: server_address: localhost
    - ./net_downlink -P 1700 -l log.csv
@@ -15,7 +14,7 @@ tmst,ftime,chan,rfch,freq,mid,stat,modu,datr,bw,codr,rssic,rssis,lsnr,size,data
 3. 作用:
    相当于LoRaWAN里的Network Server
 
-# 7 问题
+### 2 问题
 - [ ] DEPENDANCIES相关的函数定义及实现
 
 

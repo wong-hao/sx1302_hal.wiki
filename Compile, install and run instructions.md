@@ -1,4 +1,3 @@
-# 4 Compile, install and run instructions
 卖家给的[攻略](https://www.cnblogs.com/answerinthewind/p/13154904.html)：
 
 在**gw1302s**执行```make clean all```，调用所有helper program的make clean，即Clean and compile everything
