@@ -29,7 +29,7 @@
      - 测试程序中默认的**boardconf.lorawan_public = true**改成了**boardconf.lorawan_public = false**
        ，但这与**global.config**默认SyncWord同步字设置不同，故实际收发与测试时，终端同步字设置相反
        - SyncWord: LoRaWAN Regional Parameters得出0x34 (Public)
-     - **SX1302_RESET_PIN=23**改成了**SX1302_RESET_PIN=7**且去掉了其他GPIO引脚代码 (必须用GPOI7，其他没啥用)
+     - **SX1302_RESET_PIN=23**改成了**SX1302_RESET_PIN=7**且去掉了其他GPIO引脚代码 (必须用GPOI7，其他没啥影响)
 
 ### 4 与程序的关系
 thread_jit入队出队的队列正是两个SX1250对应的radio_0、radio_1
