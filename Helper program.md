@@ -1,7 +1,36 @@
 ### 1 [Downlink server](https://github.com/Lora-net/sx1302_hal/tree/master/util_net_downlink)
 1. input:
-   - 启动UDP forwarded: server_address: localhost
-   - ./net_downlink -P 1700 -l log.csv
+   - 启动UDP forwarded: server_address: **localhost**
+   - ```cpp 
+      pi@raspberrypi:~/sx1302_hal/bin $ ./net_downlink -P 1700 -l log.csv
+      +++ Start of network uplink logger (30ms delay) +++
+      INFO: util_net_downlink listening on port 1700
+
+      INFO: End of downstream thread for RF 0
+
+      INFO: End of downstream thread for RF1
+      -> pkt in , host 127.0.0.1 (port 41453), 242 bytes, PUSH_DATA from gateway 0x0016C001FF10D3F6
+      <-  pkt out, PUSH_ACK for host 127.0.0.1 (port 41453), 4 bytes sent for ACK
+      -> pkt in , host 127.0.0.1 (port 36834), 12 bytes, PULL_DATA from gateway 0x0016C001FF10D3F6
+      <-  pkt out, PULL_ACK for host 127.0.0.1 (port 36834), 4 bytes sent for ACK
+      -> pkt in , host 127.0.0.1 (port 41453), 242 bytes, PUSH_DATA from gateway 0x0016C001FF10D3F6
+      <-  pkt out, PUSH_ACK for host 127.0.0.1 (port 41453), 4 bytes sent for ACK
+      -> pkt in , host 127.0.0.1 (port 36834), 12 bytes, PULL_DATA from gateway 0x0016C001FF10D3F6
+      <-  pkt out, PULL_ACK for host 127.0.0.1 (port 36834), 4 bytes sent for ACK
+      -> pkt in , host 127.0.0.1 (port 41453), 243 bytes, PUSH_DATA from gateway 0x0016C001FF10D3F6
+      <-  pkt out, PUSH_ACK for host 127.0.0.1 (port 41453), 4 bytes sent for ACK
+      -> pkt in , host 127.0.0.1 (port 41453), 167 bytes, PUSH_DATA from gateway 0x0016C001FF10D3F6
+      <-  pkt out, PUSH_ACK for host 127.0.0.1 (port 41453), 4 bytes sent for ACK
+      -> pkt in , host 127.0.0.1 (port 36834), 12 bytes, PULL_DATA from gateway 0x0016C001FF10D3F6
+      <-  pkt out, PULL_ACK for host 127.0.0.1 (port 36834), 4 bytes sent for ACK
+      -> pkt in , host 127.0.0.1 (port 41453), 242 bytes, PUSH_DATA from gateway 0x0016C001FF10D3F6
+      <-  pkt out, PUSH_ACK for host 127.0.0.1 (port 41453), 4 bytes sent for ACK
+      ^CERROR: recvfrom returned Interrupted system call 
+      INFO: Exiting uplink logger
+      ```
+
+
+
 2. log.csv:
 ```cpp
 tmst,ftime,chan,rfch,freq,mid,stat,modu,datr,bw,codr,rssic,rssis,lsnr,size,data
