@@ -1,0 +1,113 @@
+# 2 DEPENDANCIES
+
+## 2.1 c library function
+```cpp
+#include <stdint.h>         /* C99 types */
+#include <stdbool.h>        /* bool type */
+#include <stdio.h>          /* printf, fprintf, snprintf, fopen, fputs */
+#include <inttypes.h>       /* PRIx64, PRIu64... */
+
+#include <string.h>         /* memset */
+#include <signal.h>         /* sigaction */
+#include <time.h>           /* time, clock_gettime, strftime, gmtime */
+#include <sys/time.h>       /* timeval */
+#include <unistd.h>         /* getopt, access */
+#include <stdlib.h>         /* atoi, exit */
+#include <errno.h>          /* error messages */
+#include <math.h>           /* modf */
+
+#include <sys/socket.h>     /* socket specific definitions */
+#include <netinet/in.h>     /* INET constants and stuff */
+#include <arpa/inet.h>      /* IP address conversion stuff */
+#include <netdb.h>          /* gai_strerror */
+
+#include <pthread.h>
+```
+
+### 2.1.1 复杂函数
+
+#### 2.1.1.1 signal
+1. https://blog.csdn.net/pmt123456/article/details/53544295
+2. [```system()```](https://blog.csdn.net/joker0910/article/details/6646336)
+
+#### 2.1.1.2 unistd
+1. https://blog.csdn.net/u014470361/article/details/84110216
+
+#### 2.1.1.3 thread
+1. [```pthread_mutex_lock() / pthread_mutex_unlock()```](https://blog.csdn.net/yusiguyuan/article/details/40627775)，注意每次使用时lock的pthread_mutex_t对象都不同
+2. [```pthread_create()```](https://blog.csdn.net/liangxanhai/article/details/7767430)
+3. [```pthread_join()```](https://ask.csdn.net/questions/267690?utm_medium=distribute.pc_relevant_t0.none-task-ask_topic-BlogCommendFromBaidu-1.control&depth_1-utm_source=distribute.pc_relevant_t0.none-task-ask_topic-BlogCommendFromBaidu-1.control)
+4. [```phtread_cancel()```](https://www.cnblogs.com/lijunamneg/archive/2013/01/25/2877211.html)
+5. - [```time()```](https://blog.csdn.net/zyex1108/article/details/45154211)
+   - [```gtime()```](https://www.runoob.com/cprogramming/c-function-gmtime.html)
+   - [```strftime()```](https://blog.csdn.net/SanQi_Abao/article/details/94964665)：获得stat_timestamp：目前的格林威治时间
+   - [```clock_gettime```](https://blog.csdn.net/weixin_44880138/article/details/102605681)
+
+#### 2.1.1.4 socket: 用于gateway与server通信
+1. [```getaddrinfo()```](https://www.jianshu.com/p/df165c54d0b2)
+2. [```getaddrinfo()```](https://blog.csdn.net/u011003120/article/details/78277133)
+   - for (q=result; q!=NULL; q=q->ai_next)：简单来说就是遍历。因为一个域名可能不止一个IP地址，所以，需要遍历res中的next，如下，是否还有下一个节点(即是否还有下一个IP地址信息)
+3. [```socket()```](http://c.biancheng.net/view/2131.html)
+4. [```getnameinfo()```](https://blog.csdn.net/ahafg/article/details/52908705)
+5. [```connect()```](https://blog.csdn.net/cj83111/article/details/5364138)
+6. [```send()```](https://www.cnblogs.com/jianqiang2010/archive/2010/08/20/1804598.htmll)
+7. [```recv()```](https://www.cnblogs.com/fnlingnzb-learner/p/8523206.html)
+8. [```setsockopt()```](https://allen.blog.csdn.net/article/details/71078044?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-3.control&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-3.control)
+9. [字节序](https://www.ruanyifeng.com/blog/2016/11/byte-order.html)
+    - [Little Endian to Big Endian](https://www.scadacore.com/tools/programming-calculators/online-hex-converter/)
+
+sock_up：
+- init：main
+- send：PUSH_DATA 
+- recv：PUSH_ACK 
+
+sock_down：
+- init：main
+- send：PULL_DATA 
+- recv：
+  - PULL_ACK 
+  - PULL_RESP 
+
+#### 2.1.1.5 String
+1. [```snprintf()```](https://baike.baidu.com/item/snprintf())
+2. [```modf()```](https://www.runoob.com/cprogramming/c-function-modf.html)
+
+#### 2.1.1.6 Sequence
+[```#if...#endif ```](https://blog.csdn.net/dwell548560/article/details/76187095): Source Insight 4.0不能看出哪些代码不能实际运行，而VS code可以通过虚化代码显示
+
+## 2.2 Third party libraries：libtools
+```cpp
+#include "parson.h"  //.. / libtools / src / parson.c
+#include "base64.h" //.. / libtools / src / base64.c
+```
+
+### 2.2.1 复杂函数
+[Parson library](http://kgabis.github.io/parson/)
+
+
+## 2.3 Core library: libloragw
+> statically linked with the libloragw Lora concentrator library
+
+> The sx1302_hal is a host driver/HAL to build a Corecell reference design which communicates through SPI with a concentrator board based on Semtech SX1302 multi-channel modem and SX1250 RF transceivers
+```cpp
+#include "loragw_hal.h" //.. / libloragw / src / loragw_hal.c
+#include "loragw_aux.h" //.. / libloragw / src / loragw_aux.c
+#include "loragw_reg.h" //.. / libloragw / src / loragw_reg.c
+#include "loragw_gps.h" //.. / libloragw / src / loragw_gps.c
+```
+## 2.4 jitqueue
+```cpp
+#include "jitqueue.h" //.. / packet_forwarder / src / jitqueue.c
+#include "trace.h" //.. / packet_forwarder / inc / trace.h
+```
+
+## 2.5 tools
+lgw_receive接收到的包调用其crc函数校验，与private function: crc16有本质区别
+
+## 2.6 注意
+1. .h文件介绍用法，.c文件介绍实现，都需要看
+2. jit_*函数和lgw _*_*函数的用法：
+   - a = function(b, &c, ...)
+     - a：判断函数是否调用 (执行)成功的返回值
+     - b：函数利用的变量
+     - c：***函数改变的/得到的变量***
