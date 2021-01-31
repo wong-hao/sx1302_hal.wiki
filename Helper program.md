@@ -1,4 +1,4 @@
-### 1 [Downlink server](https://github.com/Lora-net/sx1302_hal/tree/master/util_net_downlink)
+### 1 [Downlink server](https://github.com/wong-hao/sx1302_hal/tree/master/util_net_downlink)
 1. input:
    - 启动UDP forwarded: server_address: **localhost**
    - ```cpp 
