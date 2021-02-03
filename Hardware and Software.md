@@ -1,4 +1,4 @@
-### 1 组成
+### 1 硬件组成
 1. multi-channel SX1302 baseband IC
 2. two SX1250 RF transceivers
    
@@ -33,3 +33,8 @@
 
 ### 4 与程序的关系
 thread_jit入队出队的队列正是两个SX1250对应的radio_0、radio_1
+
+### 5 [LoRa Basics Station](https://tech-journal.semtech.com/expert-series-5-things-you-need-to-know-about-lorawan-based-gateways)
+1. LoRa Basics Station = Semtech UDP packet forwarder + ChirpStack Gateway Bridge
+2. [源码](https://github.com/lorabasics/basicstation)
+3. [docs](https://doc.sm.tc/station/index.html)
