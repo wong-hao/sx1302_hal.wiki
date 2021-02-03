@@ -7,3 +7,4 @@
 3. [Rimelink](https://blog.csdn.net/jiangjunjie_2005/article/details/54603122)
 4. IF chain: [Semetech](https://lora-developers.semtech.com/knowledge-base/faq/P40)
 5. antenna gain: [Semetech](https://lora-developers.semtech.com/knowledge-base/faq/P40)
+6. SyncWord: LoRaWAN Regional Parameters得出0x34 (Public)

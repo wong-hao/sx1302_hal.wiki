@@ -27,8 +27,7 @@
        - [I2C作用2](https://github.com/Lora-net/sx1302_hal/blob/05416800cd3f3681db49201fe4335835ef91c1a2/libloragw/src/loragw_hal.c#L1283)
        - Source Insight 4.0不能看出哪些代码不能实际运行，而VS code可以通过虚化代码显示
      - 测试程序中默认的**boardconf.lorawan_public = true**改成了**boardconf.lorawan_public = false**
-       ，但这与**global.config**默认SyncWord同步字设置不同，故实际收发与测试时，终端同步字设置相反
-       - SyncWord: LoRaWAN Regional Parameters得出0x34 (Public)
+       ，但这与**global.config**默认SyncWord同步字设置不同，故实际收发与测试时，终端同步字设置需要改变
      - **SX1302_RESET_PIN=23**改成了**SX1302_RESET_PIN=7**且去掉了其他GPIO引脚代码 (必须用GPOI7，其他没啥影响)
 
 ### 4 与程序的关系
