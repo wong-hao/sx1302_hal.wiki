@@ -45,7 +45,9 @@ tmst,ftime,time,chan,rfch,freq,mid,stat,modu,datr,bw,codr,rssic,rssis,lsnr,size,
 ```
 
 3. 作用:
-   - 相当于LoRaWAN里的Gateway-bridge
+   - 与LoRaWAN里的Gateway-bridge作用相似/冲突:
+     - Gateway-bridge配置文件中使用了``udp_bind = "0.0.0.0:1700"``
+     - 故只有Gateway-bridge安装在云端而非网关上时可以共用
    - [util_net_downlink](https://github.com/Lora-net/sx1302_hal/tree/master/util_net_downlink) (sx1302) = [util_sink](https://github.com/Lora-net/packet_forwarder/tree/master/util_sink) + [util_ack](https://github.com/Lora-net/packet_forwarder/tree/master/util_ack) + [util_tx_test](https://github.com/Lora-net/packet_forwarder/tree/master/util_tx_test) (sx1301)
 
 ### 2 问题
