@@ -67,3 +67,24 @@ Closing SPI communication interface
 CoreCell reset through GPIO7...
 =========== Test End ===========
 ```
+
+### 2 发送测试
+```cpp
+pi@raspberrypi:~/sx1302_hal/bin $ ./test_loragw_hal_tx -r 1250 -f 475.5 -s 12 -n 10 --pwid 22
+```
+结合接收测试可知发送测试的size即PHYPayload.size，且使用hex发送以下内容
+
+```cpp
+pkt.payload[0] = 0x40; /* Confirmed Data Up */
+pkt.payload[1] = 0xAB;
+pkt.payload[2] = 0xAB;
+pkt.payload[3] = 0xAB;
+pkt.payload[4] = 0xAB;
+pkt.payload[5] = 0x00; /* FCTrl */
+pkt.payload[6] = 0; /* FCnt */
+pkt.payload[7] = 0; /* FCnt */
+pkt.payload[8] = 0x02; /* FPort */
+for (i = 9; i < 255; i++) {
+    pkt.payload[i] = i;
+}
+```
