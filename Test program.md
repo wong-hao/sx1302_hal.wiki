@@ -72,7 +72,10 @@ CoreCell reset through GPIO7...
 ```cpp
 pi@raspberrypi:~/sx1302_hal/bin $ ./test_loragw_hal_tx -r 1250 -f 475.5 -s 12 -n 10 --pwid 22
 ```
-结合接收测试可知发送测试的size即PHYPayload.size，且使用hex发送以下内容
+
+``pkt.no_crc = true``：发出的是无crc校验的数据，与下行链路相同
+
+结合接收测试可知发送测试的size即PHYPayload.size，且使用hex发送以下内容：
 
 ```cpp
 pkt.payload[0] = 0x40; /* Confirmed Data Up */
@@ -88,3 +91,4 @@ for (i = 9; i < 255; i++) {
     pkt.payload[i] = i;
 }
 ```
+
