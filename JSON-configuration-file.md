@@ -1,5 +1,5 @@
 ### 1 Global.config
-[本人配置好的](https://github.com/wong-hao/sx1302_hal/blob/master/packet_forwarder/global_conf.json)
+[本人配置好的](https://github.com/wong-hao/sx1302_hal/blob/master/packet_forwarder/global_conf_raspberrypi1.json)
 
 ### 2 参数含义
 1. [SX1302CxxxGW1 Corecell ref design User Guide V1.2](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1302cxxxgw1)
