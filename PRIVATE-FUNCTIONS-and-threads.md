@@ -94,8 +94,8 @@ INFO: antenna_gain 0 dBi
 INFO: Configuring legacy timestamp
 INFO: no configuration for SX1261
 INFO: Configuring Tx Gain LUT for rf_chain 0 with 16 indexes for sx1250
-INFO: radio 0 enabled (type SX1250), center frequency 475500000, RSSI offset -207.000000, tx enabled 1, single input mode 1
-INFO: radio 1 enabled (type SX1250), center frequency 476500000, RSSI offset -207.000000, tx enabled 0, single input mode 1
+INFO: radio 0 enabled (type SX1250), center frequency 486600000, RSSI offset -207.000000, tx enabled 1, single input mode 1
+INFO: radio 1 enabled (type SX1250), center frequency 487400000, RSSI offset -207.000000, tx enabled 0, single input mode 1
 INFO: Lora multi-SF channel 0>  radio 0, IF -300000 Hz, 125 kHz bw, SF 5 to 12
 INFO: Lora multi-SF channel 1>  radio 0, IF -100000 Hz, 125 kHz bw, SF 5 to 12
 INFO: Lora multi-SF channel 2>  radio 0, IF 100000 Hz, 125 kHz bw, SF 5 to 12
@@ -108,7 +108,7 @@ INFO: Lora std channel> radio 1, IF -200000 Hz, 250000 Hz bw, SF 7, Explicit hea
 INFO: FSK channel> radio 1, IF 300000 Hz, 125000 Hz bw, 50000 bps datarate
 INFO: global_conf.json does contain a JSON object named gateway_conf, parsing gateway parameters
 INFO: gateway MAC address is configured to 0016C001FF10D3F6
-INFO: server hostname or IP address is configured to "47.110.36.225"
+INFO: server hostname or IP address is configured to "localhost"
 INFO: upstream port is configured to "1700"
 INFO: downstream port is configured to "1700"
 INFO: downstream keep-alive interval is configured to 10 seconds
@@ -116,7 +116,7 @@ INFO: statistics display interval is configured to 30 seconds
 INFO: upstream PUSH_DATA time-out is configured to 100 ms
 INFO: packets received with a valid CRC will be forwarded
 INFO: packets received with a CRC error will be forwarded
-INFO: packets received with no CRC will NOT be forwarded
+INFO: packets received with no CRC will be forwarded
 INFO: Reference latitude is configured to 31.268575 deg
 INFO: Reference longitude is configured to 120.746857 deg
 INFO: Reference altitude is configured to 100 meters
@@ -144,33 +144,41 @@ INFO: using legacy timestamp
 INFO: LoRa Service modem: configuring preamble size to 8 symbols
 ARB: dual demodulation disabled for all SF
 INFO: [main] concentrator started, packet can now be received
+INFO: concentrator EUI: 0x0016c001ff10d3f6
 ```
 ---
 
 ```cpp
-INFO: [down] PULL_ACK received in 40 ms
-INFO: [down] PULL_ACK received in 43 ms
-INFO: [down] PULL_ACK received in 40 ms
+INFO: [down] PULL_ACK received in 0 ms
+INFO: [down] PULL_ACK received in 0 ms
+INFO: [down] PULL_ACK received in 0 ms
 
-INFO: Received pkt from mote: 1350200C (fcnt=6)
+INFO: Received pkt from mote: 01CAE3C9 (fcnt=3)
 
-JSON up: {"rxpk":[{"jver":1,"tmst":82624701,"time":"2021-01-30T13:14:01.000000000Z","chan":5,"rfch":1,"freq":476.400000,"mid": 0,"stat":1,"modu":"LORA","datr":"SF12BW125","codr":"4/5","rssis":-76,"lsnr":0.5,"foff":297,"rssi":-74,"size":24,"data":"QQwgUBMABgAGAKGyw9TloaKjpKWmp6ip"}]}
-INFO: [up] PUSH_ACK received in 40 ms
+JSON up: {"rxpk":[{"jver":1,"tmst":263777037,"time":"2021-02-06T14:46:45.000000000Z","chan":7,"rfch":1,"freq":487.700000,"mid": 8,"stat":1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","rssis":-13,"lsnr":13.8,"foff":-177,"rssi":-12,"size":18,"data":"QMnjygGAAwACUVb90a51W/NP"}]}
+INFO: [up] PUSH_ACK received in 1 ms
+INFO: [down] PULL_RESP received  - token[9:82] :)
 
-##### 2021-01-30 13:14:09 GMT #####
+JSON down: {"txpk":{"imme":false,"rfch":0,"powe":14,"ant":0,"brd":0,"tmst":264777037,"freq":508.1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","ipol":true,"size":17,"data":"YMnjygGFAQADU///AeUQlfo="}}
+
+##### 2021-02-06 14:46:52 GMT #####
 ### [UPSTREAM] ###
 # RF packets received by concentrator: 1
-# CRC_OK: 50.00%, CRC_FAIL: 50.00%, NO_CRC: 0.00%
-# RF packets forwarded: 1 (24 bytes)
-# PUSH_DATA datagrams sent: 2 (454 bytes)
+# CRC_OK: 100.00%, CRC_FAIL: 0.00%, NO_CRC: 0.00%
+# RF packets forwarded: 1 (18 bytes)
+# PUSH_DATA datagrams sent: 2 (448 bytes)
 # PUSH_DATA acknowledged: 100.00%
 ### [DOWNSTREAM] ###
 # PULL_DATA sent: 3 (100.00% acknowledged)
-# PULL_RESP(onse) datagrams received: 0 (0 bytes)
-# RF packets sent to concentrator: 0 (0 bytes)
+# PULL_RESP(onse) datagrams received: 1 (193 bytes)
+# RF packets sent to concentrator: 1 (17 bytes)
 # TX errors: 0
+# TX rejected (collision packet): 0.00% (req:5, rej:0)
+# TX rejected (collision beacon): 0.00% (req:5, rej:0)
+# TX rejected (too late): 0.00% (req:5, rej:0)
+# TX rejected (too early): 0.00% (req:5, rej:0)
 ### SX1302 Status ###
-# SX1302 counter (INST): 90899765
+# SX1302 counter (INST): 270950029
 # SX1302 counter (PPS):  0
 # BEACON queued: 0
 # BEACON sent so far: 0
@@ -185,8 +193,8 @@ ERROR: invalid I2C file descriptor
 ### Concentrator temperature unknown ###
 ##### END #####
 
-JSON up: {"stat":{"time":"2021-01-30 13:14:09 GMT","lati":31.26857,"long":120.74686,"alti":100,"rxnb":1,"rxok":1,"rxfw":1,"ackr":100.0,"dwnb":0,"txnb":0,"temp":0.0}}
-INFO: [up] PUSH_ACK received in 40 ms
+JSON up: {"stat":{"time":"2021-02-06 14:46:52 GMT","lati":31.26857,"long":120.74686,"alti":100,"rxnb":1,"rxok":1,"rxfw":1,"ackr":100.0,"dwnb":1,"txnb":1,"temp":0.0}}
+INFO: [up] PUSH_ACK received in 0 ms
 ```
 
 ---
