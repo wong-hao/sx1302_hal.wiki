@@ -153,15 +153,15 @@ INFO: [down] PULL_ACK received in 0 ms
 INFO: [down] PULL_ACK received in 0 ms
 INFO: [down] PULL_ACK received in 0 ms
 
-INFO: Received pkt from mote: 01CAE3C9 (fcnt=3)
+INFO: Received pkt from mote: 00F13179 (fcnt=30)
 
-JSON up: {"rxpk":[{"jver":1,"tmst":263777037,"time":"2021-02-06T14:46:45.000000000Z","chan":7,"rfch":1,"freq":487.700000,"mid": 8,"stat":1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","rssis":-13,"lsnr":13.8,"foff":-177,"rssi":-12,"size":18,"data":"QMnjygGAAwACUVb90a51W/NP"}]}
-INFO: [up] PUSH_ACK received in 1 ms
-INFO: [down] PULL_RESP received  - token[9:82] :)
+JSON up: {"rxpk":[{"jver":1,"tmst":629535927,"time":"2021-02-07T08:16:27.000000000Z","chan":3,"rfch":0,"freq":486.900000,"mid": 8,"stat":1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","rssis":-33,"lsnr":13.2,"foff":-215,"rssi":-32,"size":18,"data":"QHkx8QCAHgACFvHMsUCyMofr"}]}
+INFO: [up] PUSH_ACK received in 0 ms
+INFO: [down] PULL_RESP received  - token[18:121] :)
 
-JSON down: {"txpk":{"imme":false,"rfch":0,"powe":14,"ant":0,"brd":0,"tmst":264777037,"freq":508.1,"modu":"LORA","datr":"SF7BW125","codr":"4/5","ipol":true,"size":17,"data":"YMnjygGFAQADU///AeUQlfo="}}
+JSON down: {"txpk":{"imme":false,"rfch":0,"powe":14,"ant":0,"brd":0,"tmst":630535927,"freq":507.3,"modu":"LORA","datr":"SF7BW125","codr":"4/5","ipol":true,"size":18,"data":"oHkx8QCACAAK/KUjRWZPSDQi"}}
 
-##### 2021-02-06 14:46:52 GMT #####
+##### 2021-02-07 08:16:28 GMT #####
 ### [UPSTREAM] ###
 # RF packets received by concentrator: 1
 # CRC_OK: 100.00%, CRC_FAIL: 0.00%, NO_CRC: 0.00%
@@ -171,14 +171,14 @@ JSON down: {"txpk":{"imme":false,"rfch":0,"powe":14,"ant":0,"brd":0,"tmst":26477
 ### [DOWNSTREAM] ###
 # PULL_DATA sent: 3 (100.00% acknowledged)
 # PULL_RESP(onse) datagrams received: 1 (193 bytes)
-# RF packets sent to concentrator: 1 (17 bytes)
+# RF packets sent to concentrator: 1 (18 bytes)
 # TX errors: 0
-# TX rejected (collision packet): 0.00% (req:5, rej:0)
-# TX rejected (collision beacon): 0.00% (req:5, rej:0)
-# TX rejected (too late): 0.00% (req:5, rej:0)
-# TX rejected (too early): 0.00% (req:5, rej:0)
+# TX rejected (collision packet): 0.00% (req:10, rej:0)
+# TX rejected (collision beacon): 0.00% (req:10, rej:0)
+# TX rejected (too late): 0.00% (req:10, rej:0)
+# TX rejected (too early): 0.00% (req:10, rej:0)
 ### SX1302 Status ###
-# SX1302 counter (INST): 270950029
+# SX1302 counter (INST): 630980821
 # SX1302 counter (PPS):  0
 # BEACON queued: 0
 # BEACON sent so far: 0
@@ -193,8 +193,8 @@ ERROR: invalid I2C file descriptor
 ### Concentrator temperature unknown ###
 ##### END #####
 
-JSON up: {"stat":{"time":"2021-02-06 14:46:52 GMT","lati":31.26857,"long":120.74686,"alti":100,"rxnb":1,"rxok":1,"rxfw":1,"ackr":100.0,"dwnb":1,"txnb":1,"temp":0.0}}
-INFO: [up] PUSH_ACK received in 0 ms
+JSON up: {"stat":{"time":"2021-02-07 08:16:28 GMT","lati":31.26857,"long":120.74686,"alti":100,"rxnb":1,"rxok":1,"rxfw":1,"ackr":100.0,"dwnb":1,"txnb":1,"temp":0.0}}
+INFO: [up] PUSH_ACK received in 1 ms
 ```
 
 ---
