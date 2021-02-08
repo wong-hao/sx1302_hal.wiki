@@ -82,6 +82,10 @@ sock_down：
 #### 2.1 复杂函数
 [Parson library](http://kgabis.github.io/parson/)
 
+bin_to_b64: PHYPayload -> data
+
+b64_to_bin: data -> PHYPayload
+
 
 ### 3 Core library: libloragw
 > statically linked with the libloragw Lora concentrator library
