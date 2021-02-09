@@ -37,7 +37,7 @@
   
 ---
 /* --- THREAD 3: CHECKING PACKETS TO BE SENT FROM JIT QUEUE AND SEND THEM --- */
-//大部分的处理都在thread_down jit_enqueue时判断，发射时需要判断的东西很少，最多看是否lgw发射成功
+//大部分的处理都在thread_down: jit_enqueue时判断，发射时需要判断的东西很少，最多看是否lgw发射成功
    ```thread_jit```：
    1. ```sig_handler```
    2. ```print_tx_status```
@@ -48,7 +48,7 @@
 
    - ```jit_queue_is_full/jit_queue_is_empty```：被上述四个函数调用的private functions
       
-   分析：是从gateway到node的通信,  [Just-In-Time" downlink scheduling](https://github.com/Lora-net/sx1302_hal/tree/master/packet_forwarder)
+   ``lgw_receive``: gateway向node发送txpkt,  [Just-In-Time" downlink scheduling](https://github.com/Lora-net/sx1302_hal/tree/master/packet_forwarder)
 ---
 /* --- THREAD 4: PARSE GPS MESSAGE AND KEEP GATEWAY IN SYNC ----------------- */ 
 
