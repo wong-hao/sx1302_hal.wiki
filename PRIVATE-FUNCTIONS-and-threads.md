@@ -48,7 +48,7 @@
 
    - ```jit_queue_is_full/jit_queue_is_empty```：被上述四个函数调用的private functions
       
-   ``lgw_receive``: gateway向node发送txpkt,  [Just-In-Time" downlink scheduling](https://github.com/Lora-net/sx1302_hal/tree/master/packet_forwarder)
+   ``lgw_send``: gateway向node发送txpkt,  [Just-In-Time" downlink scheduling](https://github.com/Lora-net/sx1302_hal/tree/master/packet_forwarder)
 ---
 /* --- THREAD 4: PARSE GPS MESSAGE AND KEEP GATEWAY IN SYNC ----------------- */ 
 
