@@ -32,8 +32,6 @@
    - ```jit_init```：对应THREAD 2：thread_down
 
    - ```jit_enqueue```：对应THREAD 2：thread_down
-
-   - ``lgw_receive``: gateway向node发送数据包
   
 ---
 /* --- THREAD 3: CHECKING PACKETS TO BE SENT FROM JIT QUEUE AND SEND THEM --- */
@@ -57,7 +55,7 @@
 - https://lora-developers.semtech.com/library/tech-papers-and-guides/lora-and-lorawan/
 
    ```thread_gps```：
-   1. ```gps_process_sync```：time_reference_gps；具体的GPS <-> timestamp TIME REFERENCE
+   1. ```gps_process_sync```：更新GPS时间参考time_reference_gps；作用: GPS <-> timestamp TIME REFERENCE
    2. ```gps_process_coords```
 
 ---
