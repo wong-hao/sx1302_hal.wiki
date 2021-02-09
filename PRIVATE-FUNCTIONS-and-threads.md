@@ -27,7 +27,7 @@
    2. ```difftimespec```
    3. ```crc16```：对发射的包进行crc检验
    4. ```get_tx_gain_lut_index``` //jit_enqueue前查tx_gain_lut表
-   5. ```send_tx_ack```：返回jit_enqueue相关错误；gps_enabled与gps_ref_valid任意一个不满足都会发送JIT_ERROR_GPS_UNLOCKED，说明gps出问题统一用**UNLOCKED**代替
+   5. ```send_tx_ack```：send acknoledge datagram to server: jit_enqueue正常或相关错误、警告
 
    - ```jit_init```：对应THREAD 2：thread_down
 
