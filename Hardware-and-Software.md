@@ -33,7 +33,7 @@
      - **SX1302_RESET_PIN=23**改成了**SX1302_RESET_PIN=7**且去掉了其他GPIO引脚代码 (必须用GPOI7，其他没啥影响)
 
 ### 4 与程序的关系
-thread_jit入队出队的队列正是两个SX1250对应的radio_0、radio_1
+thread_jit入队出队的队列rf正是两个SX1250对应的radio_0、radio_1
 
 ### 5 [LoRa Basics Station](https://lora-developers.semtech.com/library/tech-papers-and-guides/how-to-use-lora-basics-station)
 1. LoRa Basics Station = Semtech UDP packet forwarder + ChirpStack Gateway Bridge
