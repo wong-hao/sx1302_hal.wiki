@@ -220,9 +220,9 @@ INFO: Exiting packet forwarder program
     > There is no authentication of the gateway or the server, and the acknowledges are only used for network quality assessment, not to correct UDP datagrams losses (no retries).
 
 
-2. [LoRaWAN Network Server Demonstration: Gateway to Server Interface Definition](https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc2hhcmVwb2ludC5jb20vOmI6L2cvcGVyc29uYWwvMjIwMjA0NjAxX3NldV9lZHVfY24vRVJ4VTcxc1RCNFJEaFhVU0RUTXlXdU1CNHc1NHQyZ3JhT3NvdUpVckszYkt0dz9lPUVoWXBMdw==.mp3)
-3. [LoRaWAN Network Server Demonstration: Inter-Server interface definition](https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc2hhcmVwb2ludC5jb20vOmI6L2cvcGVyc29uYWwvMjIwMjA0NjAxX3NldV9lZHVfY24vRWV6TEpyY0lBMEJBbUpGQVlpN0NpcDRCWENDZEVFWm43RjZ6SXVJbmlvUDZzZz9lPWYyNVpJNw==.mp3)
-4. [剖析 LoRaWAN Gateway 核心代码](https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc2hhcmVwb2ludC5jb20vOmI6L2cvcGVyc29uYWwvMjIwMjA0NjAxX3NldV9lZHVfY24vRVJXaXJLdnJiVEZPaS1xUGk3OFFfVTRCUm4tM1dwLXVwNTNLdVJ6ZE9leDllZz9lPXR6OWh3eA==.mp3)
+2. [LoRaWAN Network Server Demonstration: Gateway to Server Interface Definition](https://github.com/wong-hao/LoRa-Wiki/blob/main/Network%20Server/LoRa%20gateway%20to%20network%20server%20interface%20definition.pdf)
+3. [LoRaWAN Network Server Demonstration: Inter-Server interface definition](https://github.com/wong-hao/LoRa-Wiki/blob/main/Network%20Server/LoRa%20inter-server%20interface%20definition.pdf)
+4. [剖析 LoRaWAN Gateway 核心代码](https://github.com/wong-hao/LoRa-Wiki/blob/main/Gateway/%E5%89%96%E6%9E%90%20LoRaWAN%20Gateway%20%E6%A0%B8%E5%BF%83%E4%BB%A3%E7%A0%81%20%E5%AE%8C%E6%95%B4%E7%89%88.pdf)
 5. [PROTOCOL相关](https://blog.csdn.net/m0_38008027/article/details/89086175)
 
 #### 3.1 UPstream protocol
