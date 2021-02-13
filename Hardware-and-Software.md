@@ -9,7 +9,7 @@
 
 
 ### 2 Concentrator reference design
-#### 2.1 [SX1302CxxxGW1](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/Corecell_Reference_Design_User_Guide_V1_2.pdf): v1.0.5
+#### 2.1 [SX1302CxxxGW1](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/Corecell_Reference_Design_User_Guide_V1_2.pdf)
 1. multi-channel SX1302 baseband IC
 2. two SX1250 RF transceivers
      
@@ -23,6 +23,9 @@
   modulation schemes over the 150-960 MHz ISM frequency bands.  
 
   > One SX1302 and two SX1250 transceivers are used to complete an eight channel LoRa concentrator. 
+
+
+3. 对应[Semtech udp packet forwarder v1.0.5](https://github.com/wong-hao/sx1302_hal/tree/backup)
 
 #### 2.2 [SX1303CTSXXXGW1](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1303ctsxxxgw1)
 
