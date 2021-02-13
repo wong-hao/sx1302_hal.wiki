@@ -39,3 +39,4 @@ thread_jit入队出队的队列rf正是两个SX1250对应的radio_0、radio_1
 1. LoRa Basics Station = Semtech UDP packet forwarder + ChirpStack Gateway Bridge
 2. [源码](https://github.com/lorabasics/basicstation)
 3. [docs](https://doc.sm.tc/station/index.html)
+4. [multitech](https://www.multitech.net/developer/software/lora/running-basic-station-on-conduit/)
