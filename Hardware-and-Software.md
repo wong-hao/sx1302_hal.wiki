@@ -1,14 +1,20 @@
 ### 1 硬件组成
-1. multi-channel SX1302 baseband IC
-2. two SX1250 RF transceivers
-   
-这与global.config中的"SX130x_conf"紧密相关：["SX130x_conf" that should contain the parameters for the Lora concentrator board (RF channels definition, modem parameters, etc) ](https://github.com/Lora-net/sx1302_hal/tree/master/packet_forwarder)
+
+#### 1.1 [SX1302 LoRa Gateway Baseband Processor](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/DS_SX1302_V1.2.pdf)
+> The SX1302 can accommodate any of the following RF front-end devices: SX1250, SX1255 and SX1257, all of which are Semtech products. For any other device, hardware logic could be used on the interface for translation purposes. 
+
+> The roles of these devices is to down-convert the RF signal to baseband (direct conversion or low-IF), and digitize it to feed the IQ samples to the SX1302 baseband chip.
+
+#### 1.2 [SX1250 Multi-band Sub-GHz RF Front End](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/DS_SX1250_V1.2.pdf)
+
 
 ### 2 Concentrator reference design
-- [SX1302CxxxGW1](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1302cxxxgw1): v1.0.5
-- [SX1303CTSXXXGW1](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1303ctsxxxgw1)，可从[Added support for SX1303 chip, for further Fine Timestamping support.](https://github.com/Lora-net/sx1302_hal/releases/tag/V2.0.0)看出
-- [SX1302CSSXXXGW1](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1302cssxxxgw1)，可从[Added support for Listen-Before-Talk for AS923 region / Added support for Spectral Scan with additional sx1261 radio](https://github.com/Lora-net/sx1302_hal/releases/tag/V2.0.0)看出
-- [SX1302CFDXXXGW1](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1302cfdxxxgw1)：可从[Merged the master-fdd-cn490 branch to bring support for CN490 Full-Duplex reference design](https://github.com/Lora-net/sx1302_hal/releases/tag/V2.0.0)看出
+#### 2.1 [SX1302CxxxGW1](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/Corecell_Reference_Design_User_Guide_V1_2.pdf): v1.0.5
+1. multi-channel SX1302 baseband IC
+2. two SX1250 RF transceivers
+     
+这与global.config中的"SX130x_conf"紧密相关：["SX130x_conf" that should contain the parameters for the Lora concentrator board (RF channels definition, modem parameters, etc) ](https://github.com/Lora-net/sx1302_hal/tree/master/packet_forwarder)
+
   > The SX1302 digital baseband chip is a highly innovative digital signal processing engine 
   equipped with 16 modulators, capable of demodulating 64 combinations of LoRa packets, 
   and 2 separate modulators.
@@ -17,6 +23,19 @@
   modulation schemes over the 150-960 MHz ISM frequency bands.  
 
   > One SX1302 and two SX1250 transceivers are used to complete an eight channel LoRa concentrator. 
+
+#### 2.2 [SX1303CTSXXXGW1](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1303ctsxxxgw1)
+
+可从[Added support for SX1303 chip, for further Fine Timestamping support.](https://github.com/Lora-net/sx1302_hal/releases/tag/V2.0.0)看出
+
+#### 2.3 [SX1302CSSXXXGW1](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/Corecell_for_LBT_Spectral_Scan_gateway_USB_version_User_Guide_V1_0.pdf)
+
+可从[Added support for Listen-Before-Talk for AS923 region / Added support for Spectral Scan with additional sx1261 radio](https://github.com/Lora-net/sx1302_hal/releases/tag/V2.0.0)看出
+
+
+#### 2.4 [SX1302CFDXXXGW1](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1302cfdxxxgw1)
+
+可从[Merged the master-fdd-cn490 branch to bring support for CN490 Full-Duplex reference design](https://github.com/Lora-net/sx1302_hal/releases/tag/V2.0.0)看出
 
 ### 3 Gitee
 1. [repo](https://gitee.com/rejeee/gw1302s)
