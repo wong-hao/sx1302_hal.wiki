@@ -229,19 +229,19 @@ INFO: Exiting packet forwarder program
    - 与Confirmed message没有一点关系，这个是NS自动发送的
 3. PULL_RESP packet：thread_down
    
-   prase这些packet的json分辨downlink packet class，决定发射时间（与beacon无关）
+   [TX](https://github.com/Lora-net/sx1302_hal/tree/master/packet_forwarder#51-concentrator-vs-gps-time-synchronization)
    - Class C：imme (immediately)
    - Class A：tmst (timestamp)
    - Class B：tmms (GPS time -> timestamp)，一般不采用：因为global.config中gps_tty_path与beacon_period的设置
   
-   [libloragw](https://github.com/Lora-net/sx1302_hal/tree/master/libloragw): 
+   - [libloragw](https://github.com/Lora-net/sx1302_hal/tree/master/libloragw): 
    > In 'timestamp' mode, this is transparent: the modem is started lgw_i_tx_start_delay_us microseconds before the user-set timestamp value is reached, the preamble of the packet start right when the internal timestamp counter reach target value.
    >
    >In 'immediate' mode, the packet is emitted as soon as possible: transferring the packet (and its parameters) from the host to the concentrator takes some time, then there is the lgw_i_tx_start_delay_us, then the packet is emitted.
    >
    >In 'triggered' mode (aka PPS/GPS mode), the packet, typically a beacon, is emitted lgw_i_tx_start_delay_us microsenconds after a rising edge of the trigger signal. Because there is no way to anticipate the triggering event and start the analog circuitry beforehand, that delay must be taken into account in the protocol.
 
-   根据数据包类型将其``jit_enqueue``到jit_queue
+   - 根据数据包类型将其``jit_enqueue``到jit_queue
 4. TX_ACK packet：thread_down
 
 5. [PROTOCOL补充](https://blog.csdn.net/m0_38008027/article/details/89086175)
