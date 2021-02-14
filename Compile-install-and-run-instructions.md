@@ -1,8 +1,10 @@
-### 1 [Github](https://github.com/Lora-net/sx1302_hal#4-compile-install-and-run-instructions)
-#### 1.1 本地主机
+### 1 [概览](https://github.com/Lora-net/sx1302_hal#4-compile-install-and-run-instructions)
+
+### 2 一次性操作
+#### 2.1 本地主机
 私钥已经在Github连接时生成过了
 
-#### 1.2 树莓派
+#### 2.2 树莓派
 1. ``ssh-copy-id -i ~/.ssh/id_rsa.pub pi@树莓派IP地址``，接下来可以在任意终端中执行``ssh pi@树莓派IP地址``登录；``exit``退出
 2. 执行
    ```cpp
@@ -41,11 +43,11 @@
     and check to make sure that only the key(s) you wanted were added.
     ```
     接下来执行都不需要输入密码了
-#### 1.3 Termius
+#### 2.3 Termius
 [Zhihu](https://zhuanlan.zhihu.com/p/105025848): 直接导入id_rsa无后缀文件
 
 
-### 2 执行方法
+### 3 可重复操作
 
 1. 卖家给的[攻略](https://www.cnblogs.com/answerinthewind/p/13154904.html)：
 
