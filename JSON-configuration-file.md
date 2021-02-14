@@ -19,9 +19,9 @@
    - [LoRaWAN频率计划 (CN470_80_87)](https://heltec-automation.readthedocs.io/zh_CN/latest/general/lorawan_frequency_plans.html#cn470-510)
 6. GPS:
       > [In order for a LoRaWAN network to support Class B devices, all the LoRaWAN gateways in this network need to have a built-in GPS timing source, so they all can be synchronized to the exact beacon timing.](https://lora-developers.semtech.com/library/tech-papers-and-guides/lorawan-class-b-devices)
-
+      >
       > [In order for a LoRaWAN network to support Class B devices, all the LoRaWAN gateways in this network need to have a built-in GPS timing source, so they all can be synchronized to the exact beacon timing.](https://lora-developers.semtech.com/library/tech-papers-and-guides/lora-and-lorawan/)
-
+      >
       > [Most commercial gateways have either a built-in GPS or have an input to use an external one. The GPS is mandatory for Class B so that the beacons are all synchronized.](https://lora-developers.semtech.com/knowledge-base/faq)
 7. [rssi_offset](https://lora-developers.semtech.com/knowledge-base/faq/P40)
 8. fine_timestamp:

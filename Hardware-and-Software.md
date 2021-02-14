@@ -2,20 +2,22 @@
 
 #### 1.1 [SX1302 LoRa Gateway Baseband Processor](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/DS_SX1302_V1.2.pdf)
 > The SX1302 can accommodate any of the following RF front-end devices: SX1250, SX1255 and SX1257, all of which are Semtech products. For any other device, hardware logic could be used on the interface for translation purposes. 
-
+>
 > The roles of these devices is to down-convert the RF signal to baseband (direct conversion or low-IF), and digitize it to feed the IQ samples to the SX1302 baseband chip.
-
+>
 > [The SX1301 device is the baseband signal processor for LoRa gateways. It takes 32 MHz, 1-bit I/Q digital baseband samples as an input. It is generally paired with two SX1257 front end digitizers, though it can be used with other forms of digital RF. This is often done with the 8 x SX1301 gateway architecture Senet uses in its network deployment.](https://lora-developers.semtech.com/knowledge-base/faq/P100)
 #### 1.2 [SX1250 Multi-band Sub-GHz RF Front End](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/DS_SX1250_V1.2.pdf)
 > The SX1250 is a half-duplex RF to IQ transceiver capable of low power operation in the 150-960 MHz ISM frequency bands. The radio comprises four main blocks: 
-
+>
 > 1. Analog Front End: the transmit and receive chains, as well as the data converter interface to ensuing digital blocks. The SX1250 transceiver is capable of delivering up to +22 dBm under the battery supply. Details on both the transmit and receive parts of the chips are given in Section 4. "Analog Circuit Description" on page 14 
-
+>
 > 2. Baseband Interface: after down-conversion and digitization, I/Q samples are made available to the companion baseband chip, over a 32 MHz digital interface, described in Section 5. "Baseband Interface" on page 18 
-
+>
 > 3. Control interface: the SX1250 transceiver is typically controlled by its companion baseband chip, through a UART or SPI interface. Details are found in Section 6. "Control Interface" on page 19
-
+>
 > [SX1257 can not demodulate LoRa or FSK modulations. It just downconverts a 2 MHz spectrum in the 800 MHz frequency band in raw I and Q signals.](https://lora-developers.semtech.com/knowledge-base/faq/P20)
+
+analog-to-digital converter (ADC): analog signal -> digital signal
 ### 2 Concentrator reference design
 #### 2.1 [SX1302CxxxGW1](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/Corecell_Reference_Design_User_Guide_V1_2.pdf)
 1. multi-channel SX1302 baseband IC
@@ -23,13 +25,11 @@
      
 这与global.config中的"SX130x_conf"紧密相关：["SX130x_conf" that should contain the parameters for the Lora concentrator board (RF channels definition, modem parameters, etc) ](https://github.com/Lora-net/sx1302_hal/tree/master/packet_forwarder)
 
-  > The SX1302 digital baseband chip is a highly innovative digital signal processing engine 
-  equipped with 16 modulators, capable of demodulating 64 combinations of LoRa packets, 
-  and 2 separate modulators.
-
+  > The beacon payload, BCNPayload, consists of three parts: a network common part (that is, this data is sent identically by all gateways), an optional gateway-specific part (this part may be different for each gateway), and a timestamp time in seconds since January 6, 1980 00:00:00 UTC (the start of the GPS epoch).
+  >
   > The SX1250 is a highly integrated RF to IQ transceiver capable of supporting multiple 
   modulation schemes over the 150-960 MHz ISM frequency bands.  
-
+  >
   > One SX1302 and two SX1250 transceivers are used to complete an eight channel LoRa concentrator. 
 
 
