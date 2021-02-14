@@ -4,8 +4,12 @@
 ### 2 参数含义
 #### 2.1 总览
 1. [SX1302CxxxGW1 Corecell ref design User Guide V1.2](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/Corecell_Reference_Design_User_Guide_V1_2.pdf)
-2. [AnswerInTheWind](https://www.cnblogs.com/answerinthewind/p/13154904.html)
-3. [Rimelink](https://blog.csdn.net/jiangjunjie_2005/article/details/54603122)
+2. [SX1302 packet forwarder](https://github.com/Lora-net/sx1302_hal/tree/master/packet_forwarder#4-usage)
+   > "SX130x_conf" that should contain the parameters for the Lora concentrator board (RF channels definition, modem parameters, etc) 
+   >
+   > JSON object called "gateway_conf" that should contain the gateway parameters (gateway MAC address, IP address of the server, keep-alive time, etc)
+3. [AnswerInTheWind](https://www.cnblogs.com/answerinthewind/p/13154904.html)
+4. [Rimelink](https://blog.csdn.net/jiangjunjie_2005/article/details/54603122)
 #### 2.2 具体内容
 1. IF chain: 
    - IF = Intermediate frequency

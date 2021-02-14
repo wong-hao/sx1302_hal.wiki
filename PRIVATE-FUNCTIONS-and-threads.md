@@ -8,6 +8,7 @@
    5. ```sig_handler```
    6. ```6 threads```
 
+
    作用：2~4显示固定内容，thread_up显示UPSTREAM json内容，main显示6 threads得到的统计内容，详见3.2节
    
 ---

@@ -23,16 +23,13 @@
 #### 2.1 [SX1302CxxxGW1](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/Corecell_Reference_Design_User_Guide_V1_2.pdf)
 1. multi-channel SX1302 baseband IC
 2. two SX1250 RF transceivers
-     
-这与global.config中的"SX130x_conf"紧密相关：["SX130x_conf" that should contain the parameters for the Lora concentrator board (RF channels definition, modem parameters, etc) ](https://github.com/Lora-net/sx1302_hal/tree/master/packet_forwarder)
 
-  > The beacon payload, BCNPayload, consists of three parts: a network common part (that is, this data is sent identically by all gateways), an optional gateway-specific part (this part may be different for each gateway), and a timestamp time in seconds since January 6, 1980 00:00:00 UTC (the start of the GPS epoch).
+  > The SX1302 digital baseband chip is a highly innovative digital signal processing engine equipped with 16 modulators, capable of demodulating 64 combinations of LoRa packets, and 2 separate modulators.
   >
   > The SX1250 is a highly integrated RF to IQ transceiver capable of supporting multiple 
   modulation schemes over the 150-960 MHz ISM frequency bands.  
   >
   > One SX1302 and two SX1250 transceivers are used to complete an eight channel LoRa concentrator. 
-
 
 3. 对应[Semtech udp packet forwarder v1.0.5](https://github.com/wong-hao/sx1302_hal/tree/backup)
 
