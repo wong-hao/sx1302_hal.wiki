@@ -3,10 +3,44 @@
 私钥已经在Github连接时生成过了
 
 #### 1.2 树莓派
-``ssh-copy-id -i ~/.ssh/id_rsa.pub pi@树莓派IP地址``
+1. ``ssh-copy-id -i ~/.ssh/id_rsa.pub pi@树莓派IP地址``，接下来可以在任意终端中执行``ssh pi@树莓派IP地址``登录；``exit``退出
+2. 执行
+   ```cpp
+    pi@raspberrypi:~ $ ssh-keygen -t rsa
+    Generating public/private rsa key pair.
+    Enter file in which to save the key (/home/pi/.ssh/id_rsa): 
+    Enter passphrase (empty for no passphrase): 
+    Enter same passphrase again: 
+    Your identification has been saved in /home/pi/.ssh/id_rsa.
+    Your public key has been saved in /home/pi/.ssh/id_rsa.pub.
+    The key fingerprint is:
+    SHA256:ebYVMAXSaZ7R8ggTWlulbfFtg29e4Pejuj2oY2xE9/M pi@raspberrypi
+    The key's randomart image is:
+    +---[RSA 2048]----+
+    |        +o=*+    |
+    |       oo+*=.o.. |
+    |      . .=.*+.o.o|
+    |         o+o.o.o.|
+    |        S + o .oo|
+    |         + o oo.o|
+    |        o . . oo.|
+    |         = ....E.|
+    |        o.oooo.  |
+    +----[SHA256]-----+
+    ```
+    ```cpp
+    pi@raspberrypi:~ $ ssh-copy-id -i ~/.ssh/id_rsa.pub pi@localhost
+    /usr/bin/ssh-copy-id: INFO: Source of key(s) to be installed: "/home/pi/.ssh/id_rsa.pub"
+    /usr/bin/ssh-copy-id: INFO: attempting to log in with the new key(s), to filter out any that are already installed
+    /usr/bin/ssh-copy-id: INFO: 1 key(s) remain to be installed -- if you are prompted now it is to install the new keys
+    pi@localhost's password: 
 
-接下来可以在任意终端中执行``ssh pi@树莓派IP地址``登录；``exit``退出
+    Number of key(s) added: 1
 
+    Now try logging into the machine, with:   "ssh 'pi@localhost'"
+    and check to make sure that only the key(s) you wanted were added.
+    ```
+    接下来执行都不需要输入密码了
 #### 1.3 Termius
 [Zhihu](https://zhuanlan.zhihu.com/p/105025848): 直接导入id_rsa无后缀文件
 
