@@ -5,6 +5,8 @@
 #### 1.2 树莓派
 ``ssh-copy-id -i ~/.ssh/id_rsa.pub pi@树莓派IP地址``
 
+接下来可以在任意终端中执行``ssh pi@树莓派IP地址``登录；``exit``退出
+
 #### 1.3 Termius
 [Zhihu](https://zhuanlan.zhihu.com/p/105025848): 直接导入id_rsa无后缀文件
 
