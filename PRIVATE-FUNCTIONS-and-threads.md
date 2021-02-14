@@ -51,10 +51,6 @@
 ---
 /* --- THREAD 4: PARSE GPS MESSAGE AND KEEP GATEWAY IN SYNC ----------------- */ 
 
-  > [In order for a LoRaWAN network to support Class B devices, all the LoRaWAN gateways in this network need to have a built-in GPS timing source, so they all can be synchronized to the exact beacon timing.](https://lora-developers.semtech.com/library/tech-papers-and-guides/lorawan-class-b-devices)
-
-- https://lora-developers.semtech.com/library/tech-papers-and-guides/lora-and-lorawan/
-
    ```thread_gps```：
    1. ```gps_process_sync```：更新GPS时间参考time_reference_gps；作用: GPS <-> timestamp TIME REFERENCE
    2. ```gps_process_coords```

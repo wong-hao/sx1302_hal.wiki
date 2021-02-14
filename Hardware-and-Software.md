@@ -5,6 +5,7 @@
 
 > The roles of these devices is to down-convert the RF signal to baseband (direct conversion or low-IF), and digitize it to feed the IQ samples to the SX1302 baseband chip.
 
+> [The SX1301 device is the baseband signal processor for LoRa gateways. It takes 32 MHz, 1-bit I/Q digital baseband samples as an input. It is generally paired with two SX1257 front end digitizers, though it can be used with other forms of digital RF. This is often done with the 8 x SX1301 gateway architecture Senet uses in its network deployment.](https://lora-developers.semtech.com/knowledge-base/faq/P100)
 #### 1.2 [SX1250 Multi-band Sub-GHz RF Front End](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/DS_SX1250_V1.2.pdf)
 > The SX1250 is a half-duplex RF to IQ transceiver capable of low power operation in the 150-960 MHz ISM frequency bands. The radio comprises four main blocks: 
 
@@ -14,6 +15,7 @@
 
 > 3. Control interface: the SX1250 transceiver is typically controlled by its companion baseband chip, through a UART or SPI interface. Details are found in Section 6. "Control Interface" on page 19
 
+> [SX1257 can not demodulate LoRa or FSK modulations. It just downconverts a 2 MHz spectrum in the 800 MHz frequency band in raw I and Q signals.](https://lora-developers.semtech.com/knowledge-base/faq/P20)
 ### 2 Concentrator reference design
 #### 2.1 [SX1302CxxxGW1](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/Corecell_Reference_Design_User_Guide_V1_2.pdf)
 1. multi-channel SX1302 baseband IC
@@ -39,7 +41,7 @@
 
 #### 2.3 [SX1302CSSXXXGW1](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/Corecell_for_LBT_Spectral_Scan_gateway_USB_version_User_Guide_V1_0.pdf)
 
-可从[Added support for Listen-Before-Talk for AS923 region / Added support for Spectral Scan with additional sx1261 radio](https://github.com/Lora-net/sx1302_hal/releases/tag/V2.0.0)看出
+可从[Added support for Listen-Before-Talk for AS923 region / Added support for Spectral Scan with additional sx1261 radio](https://github.com/Lora-net/sx1302_hal/releases/tag/V2.0.0)看出; [Listen-Before-Talk (LBT) and Spectral Scan features need an additional sx1261 radio to be configured.](https://github.com/Lora-net/sx1302_hal/tree/master/libloragw)
 
 
 #### 2.4 [SX1302CFDXXXGW1](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1302cfdxxxgw1)

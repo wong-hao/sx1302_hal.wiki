@@ -2,13 +2,29 @@
 [本人配置好的](https://github.com/wong-hao/sx1302_hal/blob/master/packet_forwarder/global_conf_raspberrypi1.json)
 
 ### 2 参数含义
+#### 2.1 总览
 1. [SX1302CxxxGW1 Corecell ref design User Guide V1.2](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/Corecell_Reference_Design_User_Guide_V1_2.pdf)
 2. [AnswerInTheWind](https://www.cnblogs.com/answerinthewind/p/13154904.html)
 3. [Rimelink](https://blog.csdn.net/jiangjunjie_2005/article/details/54603122)
-4. IF chain: [Semetech](https://lora-developers.semtech.com/knowledge-base/faq/P40)
-5. antenna gain: [Semetech](https://lora-developers.semtech.com/knowledge-base/faq/P40)
-6. SyncWord: LoRaWAN Regional Parameters得出0x34 (Public)
-7. freq:
+#### 2.2 具体内容
+4. IF chain: 
+   - IF = Intermediate frequency
+   - [How many packets can the SX1301 demodulate?](https://lora-developers.semtech.com/knowledge-base/faq/P40)
+5. RF chain:
+   - RF = Radio frequency
+6. antenna gain: [Semetech](https://lora-developers.semtech.com/knowledge-base/faq/P40)
+7. SyncWord: LoRaWAN Regional Parameters得出0x34 (Public)
+8. freq:
    - [Rimelink](https://blog.csdn.net/jiangjunjie_2005/article/details/77895737)
    - [LoRaWAN频率计划 (CN470_80_87)](https://heltec-automation.readthedocs.io/zh_CN/latest/general/lorawan_frequency_plans.html#cn470-510)
+9. GPS:
+      > [In order for a LoRaWAN network to support Class B devices, all the LoRaWAN gateways in this network need to have a built-in GPS timing source, so they all can be synchronized to the exact beacon timing.](https://lora-developers.semtech.com/library/tech-papers-and-guides/lorawan-class-b-devices)
 
+      > [In order for a LoRaWAN network to support Class B devices, all the LoRaWAN gateways in this network need to have a built-in GPS timing source, so they all can be synchronized to the exact beacon timing.](https://lora-developers.semtech.com/library/tech-papers-and-guides/lora-and-lorawan/)
+
+      > [Most commercial gateways have either a built-in GPS or have an input to use an external one. The GPS is mandatory for Class B so that the beacons are all synchronized.](https://lora-developers.semtech.com/knowledge-base/faq)
+8. [rssi_offset](https://lora-developers.semtech.com/knowledge-base/faq/P40)
+9. fine_timestamp:
+- > [Fine Timestamp capability that enables Time Difference of Arrival (TDOA) network-based geolocation.](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1303)
+- [Why does Semtech force the encryption of the high resolution time-stamps in the gateway?](https://lora-developers.semtech.com/knowledge-base/faq/P120)
+- [Why does Semtech control the high resolution time-stamping?](https://lora-developers.semtech.com/knowledge-base/faq/P120)
