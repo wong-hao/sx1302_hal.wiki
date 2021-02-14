@@ -38,16 +38,16 @@
 
 #### 2.2 [SX1303CTSXXXGW1](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1303ctsxxxgw1)
 
-可从[Added support for SX1303 chip, for further Fine Timestamping support.](https://github.com/Lora-net/sx1302_hal/releases/tag/V2.0.0)看出
+可从[Added support for SX1303 chip, for further Fine Timestamping support.](https://github.com/Lora-net/sx1302_hal#v200)看出
 
 #### 2.3 [SX1302CSSXXXGW1](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/Corecell_for_LBT_Spectral_Scan_gateway_USB_version_User_Guide_V1_0.pdf)
 
-可从[Added support for Listen-Before-Talk for AS923 region / Added support for Spectral Scan with additional sx1261 radio](https://github.com/Lora-net/sx1302_hal/releases/tag/V2.0.0)看出; [Listen-Before-Talk (LBT) and Spectral Scan features need an additional sx1261 radio to be configured.](https://github.com/Lora-net/sx1302_hal/tree/master/libloragw)
+可从[Added support for Listen-Before-Talk for AS923 region / Added support for Spectral Scan with additional sx1261 radio](https://github.com/Lora-net/sx1302_hal#v200)看出; [Listen-Before-Talk (LBT) and Spectral Scan features need an additional sx1261 radio to be configured.](https://github.com/Lora-net/sx1302_hal/tree/master/libloragw)
 
 
 #### 2.4 [SX1302CFDXXXGW1](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1302cfdxxxgw1)
 
-可从[Merged the master-fdd-cn490 branch to bring support for CN490 Full-Duplex reference design](https://github.com/Lora-net/sx1302_hal/releases/tag/V2.0.0)看出
+可从[Merged the master-fdd-cn490 branch to bring support for CN490 Full-Duplex reference design](https://github.com/Lora-net/sx1302_hal#v200)看出
 
 ### 3 Gitee
 1. [repo](https://gitee.com/rejeee/gw1302s)
