@@ -18,7 +18,7 @@
    1. ```sig_handler```
    2. ```difftimespec```
    
-   ``lgw_receive``: gateway从node接收rxpkt，并根据其属性构建UPSTREAM的datagram
+   3. ``lgw_receive``: gateway从node接收rxpkt，并根据其属性构建UPSTREAM的datagram
 ---
 /* --- THREAD 2: POLLING SERVER AND ENQUEUING PACKETS IN JIT QUEUE ---------- */
 
@@ -29,6 +29,7 @@
    4. ```get_tx_gain_lut_index``` //jit_enqueue前查tx_gain_lut表
    5. ```send_tx_ack```：send acknoledge datagram to server: jit_enqueue正常或相关错误、警告
 
+   6. jit: 
    - ```jit_init```：对应THREAD 2：thread_down
 
    - ```jit_enqueue```：对应THREAD 2：thread_down
@@ -40,14 +41,15 @@
    [```thread_jit```](https://github.com/Lora-net/sx1302_hal/tree/master/packet_forwarder#5-just-in-time-downlink-scheduling)：
    1. ```sig_handler```
    2. ```print_tx_status```
-
+   
+   3. jit: 
    - ```jit_peek```：对应THREAD 3：thread_jit
 
    - ```jit_dequeue```：对应THREAD 3：thread_jit
 
    - ```jit_queue_is_full/jit_queue_is_empty```：被上述四个函数调用的private functions
       
-   ``lgw_send``: gateway向node发送txpkt
+   4. ``lgw_send``: gateway向node发送txpkt
 ---
 /* --- THREAD 4: PARSE GPS MESSAGE AND KEEP GATEWAY IN SYNC ----------------- */ 
 
@@ -215,8 +217,6 @@ INFO: Exiting packet forwarder program
 1. [PROTOCOL](https://github.com/Lora-net/sx1302_hal/blob/master/packet_forwarder/PROTOCOL.md)
    - LoRa重传:
     > There is no authentication of the gateway or the server, and the acknowledges are only used for network quality assessment, not to correct UDP datagrams losses (no retries).
-
-
 2. [LoRaWAN Network Server Demonstration: Gateway to Server Interface Definition](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Network%20Server/LoRa%20gateway%20to%20network%20server%20interface%20definition.pdf)
 3. [LoRaWAN Network Server Demonstration: Inter-Server interface definition](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Network%20Server/LoRa%20inter-server%20interface%20definition.pdf)
 4. [剖析 LoRaWAN Gateway 核心代码](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/%E5%89%96%E6%9E%90%20LoRaWAN%20Gateway%20%E6%A0%B8%E5%BF%83%E4%BB%A3%E7%A0%81%20%E5%AE%8C%E6%95%B4%E7%89%88.pdf)
@@ -237,7 +237,7 @@ INFO: Exiting packet forwarder program
    - Class A：tmst (timestamp)
    - Class B：tmms (GPS time -> timestamp)，一般不采用：因为global.config中gps_tty_path与beacon_period的设置
   
-   [参考资料](https://github.com/Lora-net/sx1302_hal/tree/master/libloragw)
+   [libloragw](https://github.com/Lora-net/sx1302_hal/tree/master/libloragw): 
    > In 'timestamp' mode, this is transparent: the modem is started lgw_i_tx_start_delay_us microseconds before the user-set timestamp value is reached, the preamble of the packet start right when the internal timestamp counter reach target value.
    >
    >In 'immediate' mode, the packet is emitted as soon as possible: transferring the packet (and its parameters) from the host to the concentrator takes some time, then there is the lgw_i_tx_start_delay_us, then the packet is emitted.
