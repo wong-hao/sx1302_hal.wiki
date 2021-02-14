@@ -36,7 +36,8 @@
 ---
 /* --- THREAD 3: CHECKING PACKETS TO BE SENT FROM JIT QUEUE AND SEND THEM --- */
 //大部分的处理都在thread_down: jit_enqueue时判断，发射时需要判断的东西很少，最多看是否lgw发射成功
-   ```thread_jit```：
+
+   [```thread_jit```](https://github.com/Lora-net/sx1302_hal/tree/master/packet_forwarder#5-just-in-time-downlink-scheduling)：
    1. ```sig_handler```
    2. ```print_tx_status```
 
@@ -46,7 +47,7 @@
 
    - ```jit_queue_is_full/jit_queue_is_empty```：被上述四个函数调用的private functions
       
-   ``lgw_send``: gateway向node发送txpkt,  [Just-In-Time" downlink scheduling](https://github.com/Lora-net/sx1302_hal/tree/master/packet_forwarder)
+   ``lgw_send``: gateway向node发送txpkt
 ---
 /* --- THREAD 4: PARSE GPS MESSAGE AND KEEP GATEWAY IN SYNC ----------------- */ 
 
@@ -237,8 +238,15 @@ INFO: Exiting packet forwarder program
    
    prase这些packet的json分辨downlink packet class，决定发射时间（与beacon无关）
    - Class C：imme (immediately)
-   - Class A：tmst (timestamp)，一般不采用：因为global.config中gps_tty_path与beacon_period的设置
-   - Class B：tmms (GPS time -> timestamp)
+   - Class A：tmst (timestamp)
+   - Class B：tmms (GPS time -> timestamp)，一般不采用：因为global.config中gps_tty_path与beacon_period的设置
   
+   [参考资料](https://github.com/Lora-net/sx1302_hal/tree/master/libloragw)
+   > In 'timestamp' mode, this is transparent: the modem is started lgw_i_tx_start_delay_us microseconds before the user-set timestamp value is reached, the preamble of the packet start right when the internal timestamp counter reach target value.
+
+   >In 'immediate' mode, the packet is emitted as soon as possible: transferring the packet (and its parameters) from the host to the concentrator takes some time, then there is the lgw_i_tx_start_delay_us, then the packet is emitted.
+
+   >In 'triggered' mode (aka PPS/GPS mode), the packet, typically a beacon, is emitted lgw_i_tx_start_delay_us microsenconds after a rising edge of the trigger signal. Because there is no way to anticipate the triggering event and start the analog circuitry beforehand, that delay must be taken into account in the protocol.
+
    根据数据包类型将其``jit_enqueue``到jit_queue
 4. TX_ACK packet：thread_down

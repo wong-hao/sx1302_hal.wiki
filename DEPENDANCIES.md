@@ -73,7 +73,7 @@ sock_down：
 ##### 1.1.6 Sequence
 [```#if...#endif ```](https://blog.csdn.net/dwell548560/article/details/76187095): Source Insight 4.0不能看出哪些代码不能实际运行，而VS code可以通过虚化代码显示
 
-### 2 Third party libraries：libtools
+### 2 [Third party libraries：libtools](https://github.com/Lora-net/sx1302_hal/tree/master/libtools/src)
 ```cpp
 #include "parson.h"  //.. / libtools / src / parson.c
 #include "base64.h" //.. / libtools / src / base64.c
@@ -87,7 +87,7 @@ sock_down：
 - b64_to_bin: data -> PHYPayload
 
 
-### 3 Core library: libloragw
+### 3 [Core library: libloragw](https://github.com/Lora-net/sx1302_hal/tree/master/libloragw)
 > statically linked with the libloragw Lora concentrator library
 
 > The sx1302_hal is a host driver/HAL to build a Corecell reference design which communicates through SPI with a concentrator board based on Semtech SX1302 multi-channel modem and SX1250 RF transceivers
