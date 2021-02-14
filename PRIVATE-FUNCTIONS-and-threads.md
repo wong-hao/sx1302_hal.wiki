@@ -12,7 +12,7 @@
    
 ---
 #### 1.2 5 threads
-/* --- THREAD 1: RECEIVING PACKETS AND FORWARDING THEM ---------------------- */
+> /* --- THREAD 1: RECEIVING PACKETS AND FORWARDING THEM ---------------------- */
 
    ```thread_up```：
    1. ```sig_handler```
@@ -20,7 +20,7 @@
    
    3. ``lgw_receive``: gateway从node接收rxpkt，并根据其属性构建UPSTREAM的datagram
 ---
-/* --- THREAD 2: POLLING SERVER AND ENQUEUING PACKETS IN JIT QUEUE ---------- */
+> /* --- THREAD 2: POLLING SERVER AND ENQUEUING PACKETS IN JIT QUEUE ---------- */
 
    ```thread_down```：
    1. ```sig_handler```
@@ -35,8 +35,9 @@
    - ```jit_enqueue```：对应THREAD 2：thread_down
   
 ---
-/* --- THREAD 3: CHECKING PACKETS TO BE SENT FROM JIT QUEUE AND SEND THEM --- */
-//大部分的处理都在thread_down: jit_enqueue时判断，发射时需要判断的东西很少，最多看是否lgw发射成功
+> /* --- THREAD 3: CHECKING PACKETS TO BE SENT FROM JIT QUEUE AND SEND THEM --- */
+
+大部分的处理都在thread_down: jit_enqueue时判断，发射时需要判断的东西很少，最多看是否lgw发射成功
 
    [```thread_jit```](https://github.com/Lora-net/sx1302_hal/tree/master/packet_forwarder#5-just-in-time-downlink-scheduling)：
    1. ```sig_handler```
@@ -51,14 +52,14 @@
       
    4. ``lgw_send``: gateway向node发送txpkt
 ---
-/* --- THREAD 4: PARSE GPS MESSAGE AND KEEP GATEWAY IN SYNC ----------------- */ 
+> /* --- THREAD 4: PARSE GPS MESSAGE AND KEEP GATEWAY IN SYNC ----------------- */ 
 
    ```thread_gps```：
    1. ```gps_process_sync```：更新GPS时间参考time_reference_gps；作用: GPS <-> timestamp TIME REFERENCE
    2. ```gps_process_coords```
 
 ---
-/* --- THREAD 5: CHECK TIME REFERENCE AND CALCULATE XTAL CORRECTION --------- */
+> /* --- THREAD 5: CHECK TIME REFERENCE AND CALCULATE XTAL CORRECTION --------- */
 
    ```thread_valid```：
    1. ```sig_handler```
