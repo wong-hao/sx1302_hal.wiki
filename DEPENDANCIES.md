@@ -87,9 +87,6 @@
 
 
 ### 3 [Core library: libloragw](https://github.com/Lora-net/sx1302_hal/tree/master/libloragw)
-> statically linked with the libloragw Lora concentrator library
->
-> The sx1302_hal is a host driver/HAL to build a Corecell reference design which communicates through SPI with a concentrator board based on Semtech SX1302 multi-channel modem and SX1250 RF transceivers
 ```cpp
 #include "loragw_hal.h" //.. / libloragw / src / loragw_hal.c
 #include "loragw_aux.h" //.. / libloragw / src / loragw_aux.c

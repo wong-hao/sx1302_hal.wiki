@@ -15,3 +15,10 @@ All of these open-sourced libraries are available from Github on https://github.
 > HAL and Packet Forwarder should be used as they are, and packaged in a larger library including a rich feature set required in an industrial gateway, such as capability to upgrade remotely, or establish a secured link to a server.
 >
 > Official libraries are released for public use under a revised BSD license, and can be found on our “LoRa-net” Github repository, available at https://github.com/Lora-net
+
+### 4 [SX1302CxxxGW1 Software Overview](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/Corecell_Reference_Design_User_Guide_V1_2.pdf)
+> The Corecell reference design software can be split in two main parts: 
+> 
+> The packet forwarder is a program running on the host of a LoRa® gateway that forwards RF packets received by the concentrator to a server through an IP/UDP link, and emits RF packets that are sent by the server. 
+> 
+> The sx1302_hal is a host driver/HAL to build a Corecell reference design which communicates through SPI with a concentrator board based on Semtech SX1302 multi-channel modem and SX1250 RF transceivers.
