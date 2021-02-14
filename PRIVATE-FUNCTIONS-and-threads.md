@@ -213,7 +213,7 @@ CoreCell ADC reset through GPIO13...
 INFO: Exiting packet forwarder program
 ```
 
-### 3 [PROTOCOL: Basic communication protocol between LoRa gateway and Network Server]((https://github.com/Lora-net/sx1302_hal/blob/master/packet_forwarder/PROTOCOL.md))
+### 3 [PROTOCOL: Basic communication protocol between LoRa gateway and Network Server](https://github.com/Lora-net/sx1302_hal/blob/master/packet_forwarder/PROTOCOL.md)
 1. LoRa重传:
    > There is no authentication of the gateway or the server, and the acknowledges are only used for network quality assessment, not to correct UDP datagrams losses (no retries).
 
