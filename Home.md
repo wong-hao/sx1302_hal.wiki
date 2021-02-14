@@ -11,7 +11,7 @@ All of these open-sourced libraries are available from Github on https://github.
 
 ### 3 [SX1250 Host Controller Interface](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/DS_SX1302_V1.2.pdf)
 > Semtech has optimized the complete reference design, made of SX1250 and SX1302, and is providing a complete Hardware Abstraction Layer (HAL), self-contained, to operate a gateway. On top of the HAL, an example application using the transceiver is also posted, it is named “Packet Forwarder”.
-
+>
 > HAL and Packet Forwarder should be used as they are, and packaged in a larger library including a rich feature set required in an industrial gateway, such as capability to upgrade remotely, or establish a secured link to a server.
-
+>
 > Official libraries are released for public use under a revised BSD license, and can be found on our “LoRa-net” Github repository, available at https://github.com/Lora-net
