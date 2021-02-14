@@ -7,17 +7,18 @@
 >
 > [The SX1301 device is the baseband signal processor for LoRa gateways. It takes 32 MHz, 1-bit I/Q digital baseband samples as an input. It is generally paired with two SX1257 front end digitizers, though it can be used with other forms of digital RF. This is often done with the 8 x SX1301 gateway architecture Senet uses in its network deployment.](https://lora-developers.semtech.com/knowledge-base/faq/P100)
 #### 1.2 [SX1250 Multi-band Sub-GHz RF Front End](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/DS_SX1250_V1.2.pdf)
-> The SX1250 is a half-duplex RF to IQ transceiver capable of low power operation in the 150-960 MHz ISM frequency bands. The radio comprises four main blocks: 
->
-> 1. Analog Front End: the transmit and receive chains, as well as the data converter interface to ensuing digital blocks. The SX1250 transceiver is capable of delivering up to +22 dBm under the battery supply. Details on both the transmit and receive parts of the chips are given in Section 4. "Analog Circuit Description" on page 14 
->
-> 2. Baseband Interface: after down-conversion and digitization, I/Q samples are made available to the companion baseband chip, over a 32 MHz digital interface, described in Section 5. "Baseband Interface" on page 18 
->
-> 3. Control interface: the SX1250 transceiver is typically controlled by its companion baseband chip, through a UART or SPI interface. Details are found in Section 6. "Control Interface" on page 19
->
-> [SX1257 can not demodulate LoRa or FSK modulations. It just downconverts a 2 MHz spectrum in the 800 MHz frequency band in raw I and Q signals.](https://lora-developers.semtech.com/knowledge-base/faq/P20)
+1. > The SX1250 is a half-duplex RF to IQ transceiver capable of low power operation in the 150-960 MHz ISM frequency bands. The radio comprises four main blocks: >
+    > - Analog Front End: the transmit and receive chains, as well as the data converter interface to ensuing digital blocks. The SX1250 transceiver is capable of delivering up to +22 dBm under the battery supply. Details on both the transmit and receive parts of the chips are given in Section 4. "Analog Circuit Description" on page 14 
+    >
+    > - Baseband Interface: after down-conversion and digitization, I/Q samples are made available to the companion baseband chip, over a 32 MHz digital interface, described in Section 5. "Baseband Interface" on page 18 
+    >
+    > - Control interface: the SX1250 transceiver is typically controlled by its companion baseband chip, through a UART or SPI interface. Details are found in Section 6. "Control Interface" on page 19
 
-analog-to-digital converter (ADC): analog signal -> digital signal
+2. > [SX1257 can not demodulate LoRa or FSK modulations. It just downconverts a 2 MHz spectrum in the 800 MHz frequency band in raw I and Q signals.](https://lora-developers.semtech.com/knowledge-base/faq/P20)
+
+3. analog-to-digital converter (ADC): analog signal -> digital signal
+
+4. thread_jit入队出队的队列rf正是两个SX1250对应的radio_0、radio_1
 ### 2 Concentrator reference design
 #### 2.1 [SX1302CxxxGW1](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/Corecell_Reference_Design_User_Guide_V1_2.pdf)
 1. multi-channel SX1302 baseband IC
@@ -57,15 +58,10 @@ analog-to-digital converter (ADC): analog signal -> digital signal
      - 使用``#if USE_I2C_SENSOR ... #endif``注释了 温度temperature相关I2C相关代码 
        - [I2C作用1](https://github.com/Lora-net/sx1302_hal/issues/28#issuecomment-755148306) 
        - [I2C作用2](https://github.com/Lora-net/sx1302_hal/blob/05416800cd3f3681db49201fe4335835ef91c1a2/libloragw/src/loragw_hal.c#L1283)
-       - Source Insight 4.0不能看出哪些代码不能实际运行，而VS code可以通过虚化代码显示
      - 测试程序中默认的**boardconf.lorawan_public = true**改成了**boardconf.lorawan_public = false**
-       ，但这与**global.config**默认SyncWord同步字设置不同，故实际收发与测试时，终端同步字设置需要改变
+       ，但这与**global.config**默认SyncWord同步字设置不同，是毫无道理的
      - **SX1302_RESET_PIN=23**改成了**SX1302_RESET_PIN=7**且去掉了其他GPIO引脚代码 (必须用GPOI7，其他没啥影响)
-
-### 4 与程序的关系
-thread_jit入队出队的队列rf正是两个SX1250对应的radio_0、radio_1
-
-### 5 [LoRa Basics Station](https://lora-developers.semtech.com/library/tech-papers-and-guides/how-to-use-lora-basics-station)
+### 4 [LoRa Basics Station](https://lora-developers.semtech.com/library/tech-papers-and-guides/how-to-use-lora-basics-station)
 1. LoRa Basics Station = Semtech UDP packet forwarder + ChirpStack Gateway Bridge
 2. [源码](https://github.com/lorabasics/basicstation)
 3. [docs](https://doc.sm.tc/station/index.html)
