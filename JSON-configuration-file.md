@@ -8,3 +8,7 @@
 4. IF chain: [Semetech](https://lora-developers.semtech.com/knowledge-base/faq/P40)
 5. antenna gain: [Semetech](https://lora-developers.semtech.com/knowledge-base/faq/P40)
 6. SyncWord: LoRaWAN Regional Parameters得出0x34 (Public)
+7. freq:
+   - [Rimelink](https://blog.csdn.net/jiangjunjie_2005/article/details/77895737)
+   - [LoRaWAN频率计划 (CN470_80_87)](https://heltec-automation.readthedocs.io/zh_CN/latest/general/lorawan_frequency_plans.html#cn470-510)
+
