@@ -6,8 +6,7 @@
 ``ssh-copy-id -i ~/.ssh/id_rsa.pub pi@树莓派IP地址``
 
 #### 1.3 Termius
-[Zhihu](termius使用ssh教程 【XShell的神器Termius】 - MacW教程的文章 - 知乎
-https://zhuanlan.zhihu.com/p/105025848): 直接导入id_rsa无后缀文件
+[Zhihu](https://zhuanlan.zhihu.com/p/105025848): 直接导入id_rsa无后缀文件
 
 
 ### 2 执行方法
