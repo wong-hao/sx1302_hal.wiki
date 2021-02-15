@@ -16,7 +16,8 @@
    - [How many packets can the SX1301 demodulate?](https://lora-developers.semtech.com/knowledge-base/faq/P40)
 2. RF chain:
    - RF = Radio frequency
-3. antenna gain: [Semetech](https://lora-developers.semtech.com/knowledge-base/faq/P40)
+3. antenna gain: 
+   - [What is antenna gain offset?](https://lora-developers.semtech.com/knowledge-base/faq/P40)
 4. SyncWord: LoRaWAN Regional Parameters得出0x34 (Public)
 5. freq:
    - [Rimelink](https://blog.csdn.net/jiangjunjie_2005/article/details/77895737)
@@ -27,7 +28,8 @@
       > [In order for a LoRaWAN network to support Class B devices, all the LoRaWAN gateways in this network need to have a built-in GPS timing source, so they all can be synchronized to the exact beacon timing.](https://lora-developers.semtech.com/library/tech-papers-and-guides/lora-and-lorawan/)
       >
       > [Most commercial gateways have either a built-in GPS or have an input to use an external one. The GPS is mandatory for Class B so that the beacons are all synchronized.](https://lora-developers.semtech.com/knowledge-base/faq)
-7. [rssi_offset](https://lora-developers.semtech.com/knowledge-base/faq/P40)
+7. rssi_offset:
+   - [What is the value of the rssi_offset parameter in the global_conf.json file on a gateway running on SX1301?](https://lora-developers.semtech.com/knowledge-base/faq/P40)
 8. fine_timestamp:
 - > [Fine Timestamp capability that enables Time Difference of Arrival (TDOA) network-based geolocation.](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1303)
 - [Why does Semtech force the encryption of the high resolution time-stamps in the gateway?](https://lora-developers.semtech.com/knowledge-base/faq/P120)
