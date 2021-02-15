@@ -88,11 +88,12 @@
 ```
 
 #### 3.1 复杂函数
-1. Json相关: [Parson library](http://kgabis.github.io/parson/)
+1. Json相关: 
+   - [Parson library](http://kgabis.github.io/parson/)
 
-2. 解码相关
-- bin_to_b64: PHYPayload -> data
-- b64_to_bin: data -> PHYPayload
+2. 解码相关:
+   - bin_to_b64: PHYPayload -> data
+   - b64_to_bin: data -> PHYPayload
 
 
 ### 4 [Core library: libloragw](https://github.com/Lora-net/sx1302_hal/tree/master/libloragw)
