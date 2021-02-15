@@ -34,3 +34,7 @@
 - > [Fine Timestamp capability that enables Time Difference of Arrival (TDOA) network-based geolocation.](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1303)
 - [Why does Semtech force the encryption of the high resolution time-stamps in the gateway?](https://lora-developers.semtech.com/knowledge-base/faq/P120)
 - [Why does Semtech control the high resolution time-stamping?](https://lora-developers.semtech.com/knowledge-base/faq/P120)
+
+9. 接收参数:
+    - chan_multiSF_i里的radio对应radio_i、if对应radio_i的freq:
+    - 对应[rxpk](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/LoRa%20gateway%20to%20network%20server%20interface%20definition.pdf)的chan、rfch与freq
