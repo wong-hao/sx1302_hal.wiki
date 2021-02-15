@@ -12,7 +12,7 @@
    作用：2~4显示固定内容，thread_up显示UPSTREAM json内容，main显示6 threads得到的统计内容，详见3.2节
    
 ---
-#### 1.2 5 threads
+#### 1.2 Five threads
 > /* --- THREAD 1: RECEIVING PACKETS AND FORWARDING THEM ---------------------- */
 
    ```thread_up```：
@@ -215,7 +215,7 @@ INFO: Exiting packet forwarder program
 ```
 
 ### 3 [PROTOCOL: Basic communication protocol between LoRa gateway and Network Server](https://github.com/Lora-net/sx1302_hal/blob/master/packet_forwarder/PROTOCOL.md)
-1. LoRa重传:
+**LoRa重传:**
    > There is no authentication of the gateway or the server, and the acknowledges are only used for network quality assessment, not to correct UDP datagrams losses (no retries).
 
 
