@@ -1,5 +1,8 @@
-### 1 [概览](https://github.com/Lora-net/sx1302_hal#4-compile-install-and-run-instructions)
-
+### 1 总览
+#### 1.1 [Github](https://github.com/Lora-net/sx1302_hal#4-compile-install-and-run-instructions)
+#### 1.2 Hardware
+1. 各种reference design
+2. [Rejee](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/M-GW1302S%20%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C(2)(1)(1).pdf)
 ### 2 一次性操作
 #### 2.1 本地主机
 私钥已经在Github连接时生成过了
