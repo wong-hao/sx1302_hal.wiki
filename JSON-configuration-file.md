@@ -3,7 +3,8 @@
 
 ### 2 参数含义
 #### 2.1 总览
-1. [SX1302CxxxGW1 Corecell ref design User Guide V1.2](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/Corecell_Reference_Design_User_Guide_V1_2.pdf)
+1. 各种Reference design:
+   > 5 JSON file for RF Parameter Tuning
 2. [SX1302 packet forwarder](https://github.com/Lora-net/sx1302_hal/tree/master/packet_forwarder#4-usage)
    > "SX130x_conf" that should contain the parameters for the Lora concentrator board (RF channels definition, modem parameters, etc) 
    >
