@@ -50,8 +50,6 @@ tmst,ftime,time,tmms,chan,rfch,freq,mid,stat,modu,datr,bw,codr,rssic,rssis,lsnr,
      - 故只有Gateway-bridge安装在云端而非网关上时可以共用
    - [util_net_downlink](https://github.com/Lora-net/sx1302_hal/tree/master/util_net_downlink) (sx1302) = [util_sink](https://github.com/Lora-net/packet_forwarder/tree/master/util_sink) + [util_ack](https://github.com/Lora-net/packet_forwarder/tree/master/util_ack) + [util_tx_test](https://github.com/Lora-net/packet_forwarder/tree/master/util_tx_test) (sx1301)
 
-### 2 问题
-- [ ] DEPENDANCIES相关的函数定义及实现
 
 
 
