@@ -28,9 +28,11 @@
    2. ```difftimespec```
    3. ```crc16```：对发射的包进行crc检验
    4. ```get_tx_gain_lut_index``` //jit_enqueue前查tx_gain_lut表
-   5. ```send_tx_ack```：send acknoledge datagram to server: jit_enqueue正常或相关错误、警告
+   5. ```send_tx_ack```：
+      - send acknoledge datagram to server: jit_enqueue正常或相关错误、警告
+      - > [The TX_ACK message is sent by a gateway to the network server as an acknowledgement to a received PULL_RESP message](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/LoRa%20gateway%20to%20network%20server%20interface%20definition.pdf)
 
-   6. jit: 
+   1. jit: 
    - ```jit_init```：对应THREAD 2：thread_down
 
    - ```jit_enqueue```：对应THREAD 2：thread_down
