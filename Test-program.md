@@ -81,22 +81,11 @@ CoreCell reset through GPIO7...
 pi@raspberrypi:~/sx1302_hal/bin $ ./test_loragw_hal_tx -r 1250 -f 475.5 -s 12 -n 10 --pwid 22
 ```
 
-``pkt.no_crc = true``：发出的是无crc校验的数据，与下行链路相同
+[默认发送nocrc、C4/5](https://github.com/Lora-net/sx1302_hal/blob/master/libloragw/tst/test_loragw_hal_tx.c#L520)，与下行链路相同
 
-结合接收测试可知发送测试的size即PHYPayload.size，且使用hex发送以下内容：
+发送测试的size即PHYPayload.size:
+- [-z参数](https://github.com/Lora-net/sx1302_hal/blob/master/libloragw/tst/test_loragw_hal_tx.c#L81)
+- [不用参数则随机](https://github.com/Lora-net/sx1302_hal/blob/master/libloragw/tst/test_loragw_hal_tx.c#L572)
 
-```cpp
-pkt.payload[0] = 0x40; /* Confirmed Data Up */
-pkt.payload[1] = 0xAB;
-pkt.payload[2] = 0xAB;
-pkt.payload[3] = 0xAB;
-pkt.payload[4] = 0xAB;
-pkt.payload[5] = 0x00; /* FCTrl */
-pkt.payload[6] = 0; /* FCnt */
-pkt.payload[7] = 0; /* FCnt */
-pkt.payload[8] = 0x02; /* FPort */
-for (i = 9; i < 255; i++) {
-    pkt.payload[i] = i;
-}
-```
+[PHYPayload具体内容](https://github.com/Lora-net/sx1302_hal/blob/master/libloragw/tst/test_loragw_hal_tx.c#L528)
 
