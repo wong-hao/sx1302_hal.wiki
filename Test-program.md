@@ -12,7 +12,8 @@ pi@raspberrypi:~/sx1302_hal/bin $ ./test_loragw_hal_rx -r 1250 -a 486.6 -b 487.4
 ```
 1. 官方建议[M-HL9-EV连金黄天线](https://www.bilibili.com/video/BV1Yt411N7MV)，但实测用直黑天线也行，且发包间隔要长，避免丢包接收不到
 
-2. 接收测试的[size](https://github.com/Lora-net/sx1302_hal/blob/master/libloragw/tst/test_loragw_hal_rx.c#L406)即PHYPayload.size
+2. - 接收测试的[size](https://github.com/Lora-net/sx1302_hal/blob/master/libloragw/tst/test_loragw_hal_rx.c#L406)即PHYPayload.size
+   - [接收几个数据包 -z参数](https://github.com/Lora-net/sx1302_hal/blob/master/libloragw/tst/test_loragw_hal_rx.c#L353)
    
 3. 接收到的数据就是原始的[**PHYPayload**](https://github.com/Lora-net/sx1302_hal/blob/master/libloragw/tst/test_loragw_hal_rx.c#L407)，而不是**data**
 
