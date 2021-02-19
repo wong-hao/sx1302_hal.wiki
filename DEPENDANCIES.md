@@ -111,10 +111,7 @@
 #include "trace.h" //.. / packet_forwarder / inc / trace.h
 ```
 
-### 6 tools
-lgw_receive接收到的包调用其crc函数校验，与private function: crc16有本质区别
-
-### 7 注意
+### 6 注意
 1. .h文件介绍用法，.c文件介绍实现，都需要看
 2. jit_*函数和lgw _*_*函数的用法：
    - a = function(b, &c, ...)

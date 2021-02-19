@@ -1,4 +1,6 @@
-### 1 [Downlink server](https://github.com/wong-hao/sx1302_hal/tree/master/util_net_downlink)
+### 1 [Helper programs](https://github.com/Lora-net/sx1302_hal#2-helper-programs)
+
+#### 1.1 [Downlink server](https://github.com/wong-hao/sx1302_hal/tree/master/util_net_downlink)
 1. input:
    - 启动UDP forwarded: server_address: **localhost**
    - ```cpp 
@@ -50,6 +52,14 @@ tmst,ftime,time,tmms,chan,rfch,freq,mid,stat,modu,datr,bw,codr,rssic,rssis,lsnr,
      - 故只有Gateway-bridge安装在云端而非网关上时可以共用
    - [util_net_downlink](https://github.com/Lora-net/sx1302_hal/tree/master/util_net_downlink) (sx1302) = [util_sink](https://github.com/Lora-net/packet_forwarder/tree/master/util_sink) + [util_ack](https://github.com/Lora-net/packet_forwarder/tree/master/util_ack) + [util_tx_test](https://github.com/Lora-net/packet_forwarder/tree/master/util_tx_test) (sx1301)
 
+### 2 [Helper scripts](https://github.com/Lora-net/sx1302_hal#2-helper-programs)
 
-
-
+#### 2.1 [tools](https://github.com/Lora-net/sx1302_hal/tree/master/tools)
+1. [reset_lgw.sh](https://github.com/Lora-net/sx1302_hal/tree/master/tools/reset_lgw.sh)
+   - tools中只有[reset_lgw.sh](https://github.com/Lora-net/sx1302_hal/blob/master/libloragw/Makefile#L53)被使用到
+2. [payload_tools](https://github.com/Lora-net/sx1302_hal/blob/master/tools/payload_tools/):
+   - [Makefile](https://github.com/Lora-net/sx1302_hal/blob/master/tools/payload_tools/Makefile)甚至都[没有被调用过](https://github.com/Lora-net/sx1302_hal/blob/master/Makefile)
+3. [systemd](https://github.com/Lora-net/sx1302_hal/tree/master/tools/systemd)
+   - 与在bin文件夹中执行lora_pkt_fwd可执行文件最大的区别: 
+     - 保存所有日志到文件中
+     - 退出host后仍继续记录，而实时执行文件则看不到

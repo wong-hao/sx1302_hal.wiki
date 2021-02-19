@@ -26,13 +26,15 @@
    ```thread_down```：
    1. ```sig_handler```
    2. ```difftimespec```
-   3. ```crc16```：对发射的包进行crc检验
-   4. ```get_tx_gain_lut_index``` //jit_enqueue前查tx_gain_lut表
-   5. ```send_tx_ack```：
+   3. ```crc16```：
+      - 对发射的包进行crc检验
+      - [lgw_receive接收到的包调用其crc函数校验](https://github.com/Lora-net/sx1302_hal/blob/master/libloragw/src/loragw_sx1302.c#L1968): 与private function: crc16有本质区别
+   1. ```get_tx_gain_lut_index``` //jit_enqueue前查tx_gain_lut表
+   2. ```send_tx_ack```：
       - send acknoledge datagram to server: jit_enqueue正常或相关错误、警告
       - > [The TX_ACK message is sent by a gateway to the network server as an acknowledgement to a received PULL_RESP message](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/LoRa%20gateway%20to%20network%20server%20interface%20definition.pdf)
 
-   1. jit: 
+   3. jit: 
    - ```jit_init```：对应THREAD 2：thread_down
 
    - ```jit_enqueue```：对应THREAD 2：thread_down

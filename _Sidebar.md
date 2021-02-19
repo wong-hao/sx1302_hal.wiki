@@ -4,5 +4,5 @@
   * [Dependances](./DEPENDANCIES)
   * [Private functions and threads](./PRIVATE-FUNCTIONS-and-threads)
   * [Hardware and software](./Hardware-and-Software)
-  * [Helper program](./Helper-program)
+  * [Helper programs and scripts](./Helper-programs-and-scripts)
   * [Test program](./Test-program)
