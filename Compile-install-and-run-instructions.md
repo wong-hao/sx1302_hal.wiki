@@ -52,11 +52,12 @@
 
 ### 3 可重复操作
 
-1. 卖家给的[攻略](https://www.cnblogs.com/answerinthewind/p/13154904.html)：
+1. 卖家给的[攻略](https://www.cnblogs.com/answerinthewind/p/13154904.html)
+2. [makefile](https://github.com/Lora-net/sx1302_hal/blob/master/Makefile):
 
-- 执行``make clean all``，调用所有helper program的make clean，即Clean and compile everything
+- 执行``make clean all``，调用子文件夹的makefile里的make clean，即Clean and compile everything
 
-- 执行``make install``，调用所有helper program的make install，把可执行程序都```scp```到gw1302s/bin中
+- 执行``make install``，调用子文件夹的makefile里make install，把可执行程序都```scp```到gw1302s/bin中
 
 - 不执行``make install_conf``，[无法将自定义的配置文件scp到bin中](https://github.com/Lora-net/sx1302_hal/blob/master/packet_forwarder/Makefile#L62)，直接自己手动复制就行
 
