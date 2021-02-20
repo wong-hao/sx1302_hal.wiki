@@ -31,14 +31,13 @@
       > [In order for a LoRaWAN network to support Class B devices, all the LoRaWAN gateways in this network need to have a built-in GPS timing source, so they all can be synchronized to the exact beacon timing.](https://lora-developers.semtech.com/library/tech-papers-and-guides/lora-and-lorawan/)
       >
       > [Most commercial gateways have either a built-in GPS or have an input to use an external one. The GPS is mandatory for Class B so that the beacons are all synchronized.](https://lora-developers.semtech.com/knowledge-base/faq)
-7. rssi_offset:
-   - [What is the value of the rssi_offset parameter in the global_conf.json file on a gateway running on SX1301?](https://lora-developers.semtech.com/knowledge-base/faq/P40)
-8. fine_timestamp:
+7. fine_timestamp:
 - > [Fine Timestamp capability that enables Time Difference of Arrival (TDOA) network-based geolocation.](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1303)
 - [Why does Semtech force the encryption of the high resolution time-stamps in the gateway?](https://lora-developers.semtech.com/knowledge-base/faq/P120)
 - [Why does Semtech control the high resolution time-stamping?](https://lora-developers.semtech.com/knowledge-base/faq/P120)
 - > [The SX1303 offers Fine Timestamp capability, which can be used with Semtech’s differential time of arrival technology.](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/DS_SX1303_W_APP_V1_2.pdf) 
-
+8. rssi_offset:
+   - [What is the value of the rssi_offset parameter in the global_conf.json file on a gateway running on SX1301?](https://lora-developers.semtech.com/knowledge-base/faq/P40)
 1. 接收参数:
     - chan_multiSF_i里的radio对应radio_i、if对应radio_i的freq:
     - 对应[rxpk](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/LoRa%20gateway%20to%20network%20server%20interface%20definition.pdf)的chan、rfch与freq
