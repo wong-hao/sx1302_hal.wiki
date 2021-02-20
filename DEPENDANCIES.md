@@ -95,7 +95,7 @@
    - bin_to_b64: PHYPayload -> data
    - b64_to_bin: data -> PHYPayload
 
-注意：与节点是否入网无关，只要网关接收到data就能在线解码出PHYPayload；节点预设的NwkSKey、AppSKey只是为了校验内容 
+注意：与节点是否入网无关，只要网关接收到data就能在线解码出PHYPayload；节点预设的NwkSKey、AppSKey只是为了校验MIC、得到FRMPayload 
 
 
 ### 4 [Core library: libloragw](https://github.com/Lora-net/sx1302_hal/tree/master/libloragw)
