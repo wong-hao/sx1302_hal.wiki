@@ -22,7 +22,9 @@
 4. SyncWord: LoRaWAN Regional Parameters得出0x34 (Public)
 5. freq:
    - [Rimelink](https://blog.csdn.net/jiangjunjie_2005/article/details/77895737)
-   - [LoRaWAN频率计划 (CN470_80_87)](https://heltec-automation.readthedocs.io/zh_CN/latest/general/lorawan_frequency_plans.html#cn470-510)
+   - LoRaWAN频率计划 (CN470_80_87):
+     - [TTN](https://www.thethingsnetwork.org/docs/lorawan/frequency-plans.html#cn470-510)
+     - [heltech](https://heltec-automation.readthedocs.io/zh_CN/latest/general/lorawan_frequency_plans.html#cn470-510)
 6. GPS:
       > [The beacon payload, BCNPayload, consists of three parts: a network common part (that is, this data is sent identically by all gateways), an optional gateway-specific part (this part may be different for each gateway), and a timestamp time in seconds since January 6, 1980 00:00:00 UTC (the start of the GPS epoch).](https://lora-developers.semtech.com/library/tech-papers-and-guides/lorawan-class-b-devices)
       >
