@@ -39,7 +39,7 @@
 8. rssi_offset:
    - [What is the value of the rssi_offset parameter in the global_conf.json file on a gateway running on SX1301?](https://lora-developers.semtech.com/knowledge-base/faq/P40)
 9. chan_multiSF_i:
-    - demodulation
+    - demodulation channels
     - SF: 5-12 / 8
     - 8*8 = 64
     - radio对应radio_i
