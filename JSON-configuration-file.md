@@ -38,6 +38,10 @@
 - > [The SX1303 offers Fine Timestamp capability, which can be used with Semtech’s differential time of arrival technology.](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/DS_SX1303_W_APP_V1_2.pdf) 
 8. rssi_offset:
    - [What is the value of the rssi_offset parameter in the global_conf.json file on a gateway running on SX1301?](https://lora-developers.semtech.com/knowledge-base/faq/P40)
-1. 接收参数:
-    - chan_multiSF_i里的radio对应radio_i、if对应radio_i的freq:
-    - 对应[rxpk](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/LoRa%20gateway%20to%20network%20server%20interface%20definition.pdf)的chan、rfch与freq
+9. chan_multiSF_i:
+    - demodulation
+    - SF: 5-12 / 8
+    - 8*8 = 64
+    - radio对应radio_i
+    - if对应radio_i的freq:
+      - 对应[rxpk](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/LoRa%20gateway%20to%20network%20server%20interface%20definition.pdf)的chan、rfch与freq
