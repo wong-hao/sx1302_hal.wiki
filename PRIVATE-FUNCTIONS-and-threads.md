@@ -33,6 +33,7 @@
    5. ```send_tx_ack```：
       - send acknoledge datagram to server: jit_enqueue正常或相关错误、警告
       - > [The TX_ACK message is sent by a gateway to the network server as an acknowledgement to a received PULL_RESP message](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/LoRa%20gateway%20to%20network%20server%20interface%20definition.pdf)
+      - [TTN](https://www.thethingsnetwork.org/docs/gateways/troubleshooting/semtech-udp.html#downlinks-are-not-transmitted-by-the-gateway)
 
    6. jit: 
    - ```jit_init```：对应THREAD 2：thread_down
