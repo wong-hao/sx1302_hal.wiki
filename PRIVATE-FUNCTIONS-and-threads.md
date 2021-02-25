@@ -29,6 +29,8 @@
    3. ```crc16```：
       - 对txpkt进行crc检验
       - [对rxpkt进行crc校验](https://github.com/Lora-net/sx1302_hal/blob/master/libloragw/src/loragw_sx1302.c#L1968): 与crc16有本质区别
+          - pkt.payload_crc_error为stat值
+          - pkt.rx_crc16_value为正确的crc值
    4. ```get_tx_gain_lut_index``` //jit_enqueue前查tx_gain_lut表
    5. ```send_tx_ack```：
       - send acknoledge datagram to server: jit_enqueue正常或相关错误、警告
