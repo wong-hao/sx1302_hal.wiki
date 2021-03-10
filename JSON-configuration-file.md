@@ -21,6 +21,7 @@
    - [What is antenna gain offset?](https://lora-developers.semtech.com/knowledge-base/faq/P40)
 4. SyncWord: LoRaWAN Regional Parameters得出0x34 (Public)
 5. freq:
+   - [小七说LoRa](https://mp.weixin.qq.com/s/jtwMUjgYRUyFYekrtfBhJQ)
    - [Rimelink](https://blog.csdn.net/jiangjunjie_2005/article/details/77895737)
    - LoRaWAN频率计划 (CN470_80_87):
      - [TTN](https://www.thethingsnetwork.org/docs/lorawan/frequency-plans.html#cn470-510)
