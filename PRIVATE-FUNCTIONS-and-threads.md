@@ -255,9 +255,13 @@ INFO: Exiting packet forwarder program
    - 根据数据包类型将其``jit_enqueue``到jit_queue
 4. TX_ACK packet：thread_down
 
-5. [PROTOCOL补充](https://blog.csdn.net/m0_38008027/article/details/89086175)
+5. PROTOCOL补充: 
+   - [CSDN](https://blog.csdn.net/m0_38008027/article/details/89086175)
+   - [freemote](https://blog.csdn.net/freemote/article/details/111737853)
+   - [iotisan](https://blog.csdn.net/iotisan/article/details/102502165)
 
 ### 4 补充资料
 1. [LoRaWAN Network Server Demonstration: Gateway to Server Interface Definition](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/LoRa%20gateway%20to%20network%20server%20interface%20definition.pdf)
 2. [LoRaWAN Network Server Demonstration: Inter-Server interface definition](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Network%20Server/LoRa%20inter-server%20interface%20definition.pdf)
 3. [剖析 LoRaWAN Gateway 核心代码](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/%E5%89%96%E6%9E%90%20LoRaWAN%20Gateway%20%E6%A0%B8%E5%BF%83%E4%BB%A3%E7%A0%81%20%E5%AE%8C%E6%95%B4%E7%89%88.pdf)
+4. [iotisan](https://blog.csdn.net/iotisan/article/details/72633960)

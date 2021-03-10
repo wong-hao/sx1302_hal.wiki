@@ -49,7 +49,9 @@
 可从[Merged the master-fdd-cn490 branch to bring support for CN490 Full-Duplex reference design](https://github.com/Lora-net/sx1302_hal#v200)看出
 
 #### 2.5 [LoRa PicoCell Gateway](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/PicoCell_Gateway_V1_0_User_Guide_V1_1.pdf)
-1. [windows GUI](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/PicoCell_Gateway_V1_0_GUI_User_Guide_V1_1.pdf)
+1. windows GUI:
+   - [介绍](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/PicoCell_Gateway_V1_0_GUI_User_Guide_V1_1.pdf)
+   - [下载](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1308p868gw)
 
 ### 3 Gitee
 1. [repo](https://gitee.com/rejeee/gw1302s)

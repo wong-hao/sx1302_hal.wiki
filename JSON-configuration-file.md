@@ -10,7 +10,7 @@
    >
    > JSON object called "gateway_conf" that should contain the gateway parameters (gateway MAC address, IP address of the server, keep-alive time, etc)
 3. [AnswerInTheWind](https://www.cnblogs.com/answerinthewind/p/13154904.html)
-4. [Rimelink](https://blog.csdn.net/jiangjunjie_2005/article/details/54603122)
+
 #### 2.2 具体内容
 1. IF chain: 
    - IF = Intermediate frequency
@@ -23,6 +23,7 @@
 5. freq:
    - [小七说LoRa](https://mp.weixin.qq.com/s/jtwMUjgYRUyFYekrtfBhJQ)
    - [Rimelink](https://blog.csdn.net/jiangjunjie_2005/article/details/80189625)
+   - [Rak](https://blog.csdn.net/RAKwireless/article/details/108491970?spm=1001.2014.3001.5501)
 6. GPS:
       > [The beacon payload, BCNPayload, consists of three parts: a network common part (that is, this data is sent identically by all gateways), an optional gateway-specific part (this part may be different for each gateway), and a timestamp time in seconds since January 6, 1980 00:00:00 UTC (the start of the GPS epoch).](https://lora-developers.semtech.com/library/tech-papers-and-guides/lorawan-class-b-devices)
       >
