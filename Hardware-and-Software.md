@@ -19,6 +19,8 @@
 3. analog-to-digital converter (ADC): analog signal -> digital signal
 
 4. thread_jit入队出队的队列rf正是两个SX1250对应的radio_0、radio_1
+
+#### 1.3 [SX1308](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/DS_SX1308_V1_2_W.pdf)
 ### 2 Concentrator reference design
 #### 2.1 [SX1302CxxxGW1](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/Corecell_Reference_Design_User_Guide_V1_2.pdf)
 1. multi-channel SX1302 baseband IC
@@ -45,6 +47,9 @@
 #### 2.4 [SX1302CFDXXXGW1](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1302cfdxxxgw1)
 
 可从[Merged the master-fdd-cn490 branch to bring support for CN490 Full-Duplex reference design](https://github.com/Lora-net/sx1302_hal#v200)看出
+
+#### 2.5 [LoRa PicoCell Gateway](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/PicoCell_Gateway_V1_0_User_Guide_V1_1.pdf)
+1. [windows GUI](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/PicoCell_Gateway_V1_0_GUI_User_Guide_V1_1.pdf)
 
 ### 3 Gitee
 1. [repo](https://gitee.com/rejeee/gw1302s)
