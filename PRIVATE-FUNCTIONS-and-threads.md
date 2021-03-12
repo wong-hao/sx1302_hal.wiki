@@ -226,7 +226,7 @@ INFO: Exiting packet forwarder program
 1. [What is LoRaWAN Specification](https://lora-alliance.org/about-lorawan/):
 [[/images/LA_System_0.svg|SSB setup]]
 
-2. **LoRa重传:**
+2. **LoRa重传:** / Automatic Repeat Request (ARQ)
    > There is no authentication of the gateway or the server, and the acknowledges are only used for network quality assessment, not to correct UDP datagrams losses (no retries).
 
 
@@ -259,6 +259,10 @@ INFO: Exiting packet forwarder program
    - [CSDN](https://blog.csdn.net/m0_38008027/article/details/89086175)
    - [freemote](https://blog.csdn.net/freemote/article/details/111737853)
    - [iotisan](https://blog.csdn.net/iotisan/article/details/102502165)
+   - ipol:
+     - paper: 
+       - Long-Lived LoRa: Prolonging the Lifetime of a LoRa Network
+       - Improving Redundancy in LoRaWAN for Mixed-Criticality Scenarios
 
 ### 4 补充资料
 1. [LoRaWAN Network Server Demonstration: Gateway to Server Interface Definition](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/LoRa%20gateway%20to%20network%20server%20interface%20definition.pdf)
