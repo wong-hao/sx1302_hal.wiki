@@ -20,6 +20,7 @@
    2. ```difftimespec```
    
    3. ``lgw_receive``: gateway从node接收rxpkt，并根据其属性构建UPSTREAM的datagram
+   4. 只保留thread_up也可使得网络服务器正常接收、解析数据，仅仅是没有任何下行通信
 ---
 > /* --- THREAD 2: POLLING SERVER AND ENQUEUING PACKETS IN JIT QUEUE ---------- */
 
@@ -233,9 +234,11 @@ INFO: Exiting packet forwarder program
 #### 3.1 UPstream protocol
 1. PUSH_DATA packet：thread_up
 2. PUSH_ACK packet：thread_up
+   - 发送上行链路不重要的一步：已经注释掉也没有任何问题，不会影响上下行通信
 
 #### 3.2 Downstream protocol
 1. PULL_DATA packet：thread_down
+   - 接收下行通信必须的一步: [It is assumed that the gateway can be behind a NAT or a firewall stopping any incoming connection. It is assumed that the server has an static IP address (or an address solvable through a DNS service) and is able to receive incoming connections on a specific port.](https://github.com/Lora-net/sx1302_hal/blob/master/packet_forwarder/PROTOCOL.md)；已经通过注释代码确定了
 2. PULL_ACK packet：thread_down
    - 与Confirmed message没有一点关系，这个是NS自动发送的
 3. PULL_RESP packet：thread_down
