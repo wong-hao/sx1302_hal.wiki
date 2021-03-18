@@ -53,19 +53,21 @@
    - [介绍](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/PicoCell_Gateway_V1_0_GUI_User_Guide_V1_1.pdf)
    - [下载](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1308p868gw)
 
-### 3 Gitee
-1. [repo](https://gitee.com/rejeee/gw1302s)
+### 3 [Semtech UDP packet forwarder (Gitee)](https://gitee.com/rejeee/gw1302s)
 
-2. Reference design: 
-   - [SX1302CxxxGW1](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1302cxxxgw1)
-   - 与GitHub的[区别](https://gitee.com/rejeee/gw1302s/commit/b06b85a7c87fce9f7d462f55b5913a3dc0c47df9)：
-     - 使用``#if USE_I2C_SENSOR ... #endif``注释了 温度temperature相关I2C相关代码 
-       - [I2C作用1](https://github.com/Lora-net/sx1302_hal/issues/28#issuecomment-755148306) 
-       - [I2C作用2](https://github.com/Lora-net/sx1302_hal/blob/05416800cd3f3681db49201fe4335835ef91c1a2/libloragw/src/loragw_hal.c#L1283)
-     - 测试程序中默认的**boardconf.lorawan_public = true**改成了**boardconf.lorawan_public = false**
-       ，但这与**global.config**默认SyncWord同步字设置不同，是毫无道理的
-     - **SX1302_RESET_PIN=23**改成了**SX1302_RESET_PIN=7**且去掉了其他GPIO引脚代码 (必须用GPOI7，其他没啥影响)
-### 4 [LoRa Basics Station](https://lora-developers.semtech.com/library/tech-papers-and-guides/how-to-use-lora-basics-station)
+1. Reference design: 
+- [SX1302CxxxGW1](https://www.semtech.com/products/wireless-rf/lora-gateways/sx1302cxxxgw1)
+1. 与GitHub的[区别](https://gitee.com/rejeee/gw1302s/commit/b06b85a7c87fce9f7d462f55b5913a3dc0c47df9)：
+- 使用``#if USE_I2C_SENSOR ... #endif``注释了 温度temperature相关I2C相关代码 
+   - [I2C作用1](https://github.com/Lora-net/sx1302_hal/issues/28#issuecomment-755148306) 
+   - [I2C作用2](https://github.com/Lora-net/sx1302_hal/blob/05416800cd3f3681db49201fe4335835ef91c1a2/libloragw/src/loragw_hal.c#L1283)
+- 测试程序中默认的**boardconf.lorawan_public = true**改成了**boardconf.lorawan_public = false**
+ ，但这与**global.config**默认SyncWord同步字设置不同，是毫无道理的
+- **SX1302_RESET_PIN=23**改成了**SX1302_RESET_PIN=7**且去掉了其他GPIO引脚代码 (必须用GPOI7，其他没啥影响)
+
+### 4 [Semtech UDP packet forwarder (Github clone)](https://github.com/wong-hao/sx1302_hal)
+1. 与Github的[区别](https://github.com/Lora-net/sx1302_hal/compare/master...wong-hao:master)
+### 5 [LoRa Basics Station](https://lora-developers.semtech.com/library/tech-papers-and-guides/how-to-use-lora-basics-station)
 1. LoRa Basics Station = Semtech UDP packet forwarder + ChirpStack Gateway Bridge
 2. [源码](https://github.com/lorabasics/basicstation)
 3. [docs](https://doc.sm.tc/station/index.html)
