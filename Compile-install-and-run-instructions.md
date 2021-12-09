@@ -54,24 +54,6 @@
     ```
     接下来执行都不需要输入密码了
 
-### 2.2 aliyun信任树莓派
-1. 树莓派的ssh私钥已经在信任自己时生成过了
-2. 阿里云接收私钥
-    ```cpp
-    pi@raspberrypi:~/.ssh $ ssh-copy-id -i ~/.ssh/id_rsa root@106.14.134.224
-    /usr/bin/ssh-copy-id: INFO: Source of key(s) to be installed: "/home/pi/.ssh/id_rsa.pub"
-    /usr/bin/ssh-copy-id: INFO: attempting to log in with the new key(s), to filter out any that are already installed
-    /usr/bin/ssh-copy-id: INFO: 1 key(s) remain to be installed -- if you are prompted now it is to install the new keys
-    root@106.14.134.224's password: 
-    bash: warning: setlocale: LC_ALL: cannot change locale (zh_CN.UTF-8)
-
-    Number of key(s) added: 1
-
-    Now try logging into the machine, with:   "ssh 'root@106.14.134.224'"
-    and check to make sure that only the key(s) you wanted were added.
-    ```
-
-
 
 ### 3 树莓派反向隧道内网穿透
 #### 3.1 autossh
@@ -87,50 +69,22 @@
 4. 阿里云：ssh pi@localhost -p 10000
 
 #### 3.2 frp
-1. [frps.ini](https://www.jianshu.com/p/7af60e2b26da)
-2. [frpc.ini](https://www.cnblogs.com/mulanhao/p/15167562.html)
-3. [多客户端](https://www.cnblogs.com/chywx/p/10939966.html)
-4. 开机启动:
-    - [systemd](https://blog.csdn.net/f245775274/article/details/119248540)
-    - 所有操作都在root用户下完成，所有需要copy的文件都先chmod 777
-        - sudo cp frpc /usr/bin/frpc
-        - sudo mkdir /etc/frp/frpc
-        - sudo cp frpc.ini /etc/frp/frpc/frpc.ini
-        - sudo cp frpc.service /etc/systemd/system/frpc.service
-        - sudo systemctl start frpc.service
-        - journalctl -xe
-
-### 4 可重复操作
-
-1. 卖家给的[攻略](https://www.cnblogs.com/answerinthewind/p/13154904.html)
-2. [makefile](https://github.com/Lora-net/sx1302_hal/blob/master/Makefile):
-
-- 执行``make clean all``，调用子文件夹的makefile里的make clean，即Clean and compile everything
-
-- 执行``make install``，调用子文件夹的makefile里make install，把可执行程序都```scp```到gw1302s/bin中
-
-- 不执行``make install_conf``，[无法将自定义的配置文件scp到bin中](https://github.com/Lora-net/sx1302_hal/blob/master/packet_forwarder/Makefile#L62)，直接自己手动复制就行
-
-2. 注意: 代码修改无需重刷系统
-
-root@haowong:~# ssh-keygen -t rsa
-Generating public/private rsa key pair.
-Enter file in which to save the key (/root/.ssh/id_rsa): 
-Enter passphrase (empty for no passphrase): 
-Enter same passphrase again: 
-Your identification has been saved in /root/.ssh/id_rsa
-Your public key has been saved in /root/.ssh/id_rsa.pub
-The key fingerprint is:
-SHA256:WzqBnHgzMgknLbJasdp5LE8XuE481BFVkqwGawkfkf8 root@haowong
-The key's randomart image is:
-+---[RSA 3072]----+
-|    .o.ooo.      |
-|  ..+  .o.       |
-|. =oo*..         |
-| o B=*++         |
-|. o.B.X.S .      |
-|.+ = = +E=       |
-|o + O . +        |
-|   B o   .       |
-|    o            |
-+----[SHA256]-----+
+1. 配置文件:
+    - [frps.ini](https://www.jianshu.com/p/7af60e2b26da)
+    - [frpc.ini](https://www.cnblogs.com/mulanhao/p/15167562.html)
+    - [多客户端](https://www.cnblogs.com/chywx/p/10939966.html)
+    - frps/frpc都一定要tcp_mux: false
+2. Docker:
+   - [安装docker](树莓派raspberry4B入坑指南 part-4  安装docker-ce 19.03 - 马马虎虎的文章 - 知乎
+https://zhuanlan.zhihu.com/p/95786730)
+   - 安装docker-compose: sudo apt pip-3 install docker-compose
+3. 手动安装
+    - 开机启动:
+        - [systemd](https://blog.csdn.net/f245775274/article/details/119248540)
+        - 所有操作都在root用户下完成，所有需要copy的文件都先chmod 777
+            - sudo cp frpc /usr/bin/frpc
+            - sudo mkdir /etc/frp/frpc
+            - sudo cp frpc.ini /etc/frp/frpc/frpc.ini
+            - sudo cp frpc.service /etc/systemd/system/frpc.service
+            - sudo systemctl start frpc.service
+            - journalctl -xe
