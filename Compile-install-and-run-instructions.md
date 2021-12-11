@@ -74,6 +74,7 @@
     - [frpc.ini](https://www.cnblogs.com/mulanhao/p/15167562.html)
     - [多客户端](https://www.cnblogs.com/chywx/p/10939966.html)
     - frps/frpc都一定要tcp_mux: false
+    - 最好采用kcp而非tcp
 2. Docker:
    - [安装docker](树莓派raspberry4B入坑指南 part-4  安装docker-ce 19.03 - 马马虎虎的文章 - 知乎
 https://zhuanlan.zhihu.com/p/95786730)
