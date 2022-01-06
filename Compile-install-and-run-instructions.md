@@ -4,7 +4,7 @@
 
 #### 1.2 Hardware
 1. 各种reference design
-2. [Rejee](https://github.com/wong-hao/LoRa-Wiki/blob/main/LoRaWAN%20documents/Gateway/M-GW1302S%20%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C(2)(1)(1).pdf)
+2. [Rejee](http://www.njrjzn.com/chanpinzhongxin/SX1302mozuxilie/21.html)
 ### 2 SSH操作
 
 #### 2.1 树莓派信任本地主机

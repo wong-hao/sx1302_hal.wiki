@@ -1,5 +1,5 @@
 ### 1 Global.config
-[本人配置好的](https://github.com/wong-hao/sx1302_hal/blob/master/packet_forwarder/global_conf_raspberrypi1.json)
+[本人配置好的](https://github.com/wong-hao/sx1302_hal/blob/master/packet_forwarder/global_conf.json)
 
 ### 2 参数含义
 #### 2.1 总览
