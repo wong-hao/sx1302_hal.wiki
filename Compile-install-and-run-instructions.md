@@ -74,6 +74,22 @@
 1. 配置文件:
     - [frps.ini](https://www.jianshu.com/p/7af60e2b26da)
     - [frpc.ini](https://www.cnblogs.com/mulanhao/p/15167562.html)
+    例子：
+    ```
+    [common]
+    server_addr = 106.14.134.224
+    server_port = 7000
+
+    pool_count = 5
+    tcp_mux = false
+
+    [raspberrypi1]
+    #type = tcp
+    protocol = kcp
+    local_ip = 127.0.0.1
+    local_port = 22
+    remote_port = 1234
+    ```
     - [多客户端](https://www.cnblogs.com/chywx/p/10939966.html)
     - frps/frpc都一定要tcp_mux: false
     - 最好采用kcp而非tcp
