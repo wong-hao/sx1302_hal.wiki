@@ -11,12 +11,12 @@
 
 1. 本地主机的ssh私钥已经在Github连接时生成过了, [查看方法](https://www.cnblogs.com/wyy1020/p/11422269.html)
 2. 树莓派接收本地主机私钥 / Termius[Zhihu](https://zhuanlan.zhihu.com/p/105025848): 直接导入id_rsa无后缀文件
+   - ``ssh-copy-id -i ~/.ssh/id_rsa.pub pi@树莓派IP地址``，接下来可以在任意终端中执行``ssh pi@树莓派IP地址``登录；``exit``退出
 
 #### 2.2 树莓派信任自己 (make install不需要密码)
 
 1. 树莓派生成私钥
    
-   - ``ssh-copy-id -i ~/.ssh/id_rsa.pub pi@树莓派IP地址``，接下来可以在任意终端中执行``ssh pi@树莓派IP地址``登录；``exit``退出
    - 执行
    ```cpp
     pi@raspberrypi:~ $ ssh-keygen -t rsa
