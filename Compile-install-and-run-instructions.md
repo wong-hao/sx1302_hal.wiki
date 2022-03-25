@@ -97,6 +97,7 @@
    - [安装docker](树莓派raspberry4B入坑指南 part-4  安装docker-ce 19.03 - 马马虎虎的文章 - 知乎
 https://zhuanlan.zhihu.com/p/95786730)
    - 安装docker-compose: sudo apt pip-3 install docker-compose
+   - [Docker daemon报错](https://blog.csdn.net/yubo_725/article/details/89885429)
 3. 手动安装
     - 开机启动:
         - [systemd](https://blog.csdn.net/f245775274/article/details/119248540)
