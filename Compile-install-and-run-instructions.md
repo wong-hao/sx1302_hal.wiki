@@ -71,33 +71,14 @@
 4. 阿里云：ssh pi@localhost -p 10000
 
 #### 3.2 frp
-1. 配置文件:
-    - [frps.ini](https://www.jianshu.com/p/7af60e2b26da)
-    - [frpc.ini](https://www.cnblogs.com/mulanhao/p/15167562.html)
-    例子：
-    ```
-    [common]
-    server_addr = 106.14.134.224
-    server_port = 7000
-
-    pool_count = 5
-    tcp_mux = false
-
-    [raspberrypi1]
-    #type = tcp
-    protocol = kcp
-    local_ip = 127.0.0.1
-    local_port = 22
-    remote_port = 1234
-    ```
-    - [多客户端](https://www.cnblogs.com/chywx/p/10939966.html)
-    - frps/frpc都一定要tcp_mux: false
-    - 最好采用kcp而非tcp
+1. [配置文件](https://github.com/wong-hao/chirpstack-docker/tree/master/frp/frpc)
 2. Docker:
-   - [安装docker](树莓派raspberry4B入坑指南 part-4  安装docker-ce 19.03 - 马马虎虎的文章 - 知乎
-https://zhuanlan.zhihu.com/p/95786730)
-   - 安装docker-compose: sudo apt pip-3 install docker-compose
-   - [Docker daemon报错](https://blog.csdn.net/yubo_725/article/details/89885429)
+   - 安装docker
+     - [32位系统](https://zhuanlan.zhihu.com/p/95786730)
+     - 64位系统与阿里云安装步骤相同
+   - 安装docker-compose: sudo apt install docker-compose
+   - [运行docker-compose却Docker daemon相关报错](https://blog.csdn.net/yubo_725/article/details/89885429)
+
 3. 手动安装
     - 开机启动:
         - [systemd](https://blog.csdn.net/f245775274/article/details/119248540)
