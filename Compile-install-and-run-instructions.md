@@ -74,8 +74,7 @@
 1. [配置文件](https://github.com/wong-hao/chirpstack-docker/tree/master/frp/frpc)
 2. Docker:
    - 安装docker
-     - [32位系统](https://zhuanlan.zhihu.com/p/95786730)
-     - 64位系统与阿里云安装步骤相同
+     - 64位系统与chirpstack安装步骤相同
    - 安装docker-compose: sudo apt install docker-compose
    - [运行docker-compose却Docker daemon相关报错](https://blog.csdn.net/yubo_725/article/details/89885429)
 
